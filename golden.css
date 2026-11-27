@@ -104,7 +104,7 @@ header h2 { color: var(--ink); opacity: 0.62; }
    like the laurels. Phones keep the hero fully orange (see above), so the dark label stays there. */
 @media (prefers-color-scheme: dark) and (min-width: 568px) {
   .award-mini p { color: #fff; }
-  .hero-awards-label { color: rgb(255 255 255 / 0.84); }
+  .hero-awards-label { color: #fff; }
 }
 
 /* ---------- Floating nav over the yellow hero ---------- */

@@ -55,8 +55,6 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matc
 let cachedScrollY   = window.scrollY;
 let cachedVW        = window.innerWidth;
 let cachedVH        = window.innerHeight;
-let giveaforkTop    = 0;
-let giveaforkH      = 0;
 let veggiesParallax = 0;
 const touchScreen = window.matchMedia('(any-pointer: coarse)').matches;
 
@@ -66,10 +64,6 @@ function cacheLayout() {
   // 500px of downward drift over (element height + viewport) of scroll —
   // same curve as the old Rellax speed -5
   if (veggiesEl) veggiesParallax = 500 / (veggiesEl.offsetHeight + cachedVH);
-  if (giveaforkEl) {
-    giveaforkTop = giveaforkEl.offsetTop;
-    giveaforkH   = giveaforkEl.offsetHeight;
-  }
 }
 cacheLayout();
 // Re-apply on resize too, so effects clear when crossing the mobile breakpoint
@@ -172,14 +166,23 @@ function applyScrollEffects() {
 
   // Footer parallax — desktop only: not on phones, and not on touch screens at any width (iPad,
   // iPhone Duo unfolded), where the photo just sits still.
-  if (!mobile && !touchScreen && !reducedMotion && giveaforkBg && giveaforkH) {
-    const rectTop    = giveaforkTop - sy;
-    const rectBottom = rectTop + giveaforkH;
+  if (!mobile && !touchScreen && !reducedMotion && giveaforkBg && giveaforkEl) {
+    // Read the geometry live: a cached offset goes stale whenever anything above changes height
+    // (late images, fonts, opened FAQ answers), which left the photo blurred at the bottom.
+    // These reads are cheap, since this handler only writes transform and filter.
+    const H          = giveaforkEl.offsetHeight;
+    const rectTop    = giveaforkEl.offsetTop - sy;
+    const rectBottom = rectTop + H;
     if (rectBottom > 0 && rectTop < vh) {
-      const progress   = (vh - rectTop) / (vh + giveaforkH);
+      const progress   = (vh - rectTop) / (vh + H);
       const translateY = (progress - 0.5) * 800;
-      const blurAmount = Math.max(0, (1 - progress * 2) * 30);
-      const brightness = 0.6 + 0.4 * Math.min(progress * 2, 1);
+      // Sharp once the section is centred, or at the very end of the page if it can't scroll that
+      // far (the section is last on the page), so the photo is always in focus at the bottom.
+      const maxScroll  = document.documentElement.scrollHeight - vh;
+      const focusTop   = Math.min(vh - 1, Math.max((vh - H) / 2, giveaforkEl.offsetTop - maxScroll));
+      const unfocus    = Math.min(1, Math.max(0, (rectTop - focusTop) / (vh - focusTop)));
+      const blurAmount = unfocus * 30;
+      const brightness = 1 - 0.4 * unfocus;
       giveaforkBg.style.transform = `translateY(${translateY}px)`;
       giveaforkBg.style.filter    = `blur(${blurAmount}px) brightness(${brightness})`;
     }

@@ -10,10 +10,63 @@
 
 /* ---------- Hero: the golden header ---------- */
 
+:root { --page-bg: 255 255 255; }
+@media (prefers-color-scheme: dark) { :root { --page-bg: 0 0 0; } }
+
+/* The orange fades into the page (white, or black in dark mode) over one long smoothstep that
+   starts behind the awards and ends at the first card texts: the hero carries the first half
+   as a page-colored veil, #features the second half as fading orange, meeting at about 78% faded, so the page color arrives just above the card headlines. */
 .hero {
   /* Continues the edges of the golden still life: amber-yellow on top, orange at the foot. */
-  background: linear-gradient(180deg, #FFAA01 0%, #FF9201 55%, #FF7801 100%);
+  background:
+    linear-gradient(180deg,
+      rgb(var(--page-bg) / 0) 0%,
+      rgb(var(--page-bg) / 0.053) 20%,
+      rgb(var(--page-bg) / 0.191) 40%,
+      rgb(var(--page-bg) / 0.381) 60%,
+      rgb(var(--page-bg) / 0.590) 80%,
+      rgb(var(--page-bg) / 0.784) 100%)
+      bottom / 100% 700px no-repeat,
+    linear-gradient(180deg, #FFAA01 0%, #FF9201 55%, #FF7801 100%);
   color: var(--ink);
+}
+
+#features {
+  background: linear-gradient(180deg,
+      rgb(255 120 1 / 0.216) 0%,
+      rgb(255 120 1 / 0.145) 20%,
+      rgb(255 120 1 / 0.086) 40%,
+      rgb(255 120 1 / 0.040) 60%,
+      rgb(255 120 1 / 0.010) 80%,
+      rgb(255 120 1 / 0) 100%)
+    0 1px / 100% 240px no-repeat;
+  /* Overlap the hero by a pixel (its height is fractional, which otherwise leaves a hairline of page color),
+     and start the gradient one pixel down so the two translucent layers never stack into a brighter line. */
+  margin-top: -1px;
+}
+
+/* With no edge between the header and the page any more, the old gaps around the first
+   headline read as a hole: tighten the space under the awards and around "Decide dinner easily". */
+.hero-cta { margin-bottom: 16px; }
+
+/* Phones stack the awards, so a veil inside the hero would put the last award's dark label on
+   dark brown. There the hero stays fully orange and #features does the whole fade instead. */
+@media (max-width: 567px) {
+  .hero { background: linear-gradient(180deg, #FFAA01 0%, #FF9201 55%, #FF7801 100%); }
+  #features {
+    background: linear-gradient(180deg,
+        #FF7801 0%,
+        rgb(255 120 1 / 0.896) 20%,
+        rgb(255 120 1 / 0.648) 40%,
+        rgb(255 120 1 / 0.352) 60%,
+        rgb(255 120 1 / 0.104) 80%,
+        rgb(255 120 1 / 0) 100%)
+      0 1px / 100% 220px no-repeat;
+  }
+}
+@media (min-width: 568px) {
+  /* Sits nearer the cards than the awards: the negative bottom margin eats into the cards' own top spacing. */
+  #features > h2 { margin-top: 72px; margin-bottom: -24px; }
 }
 
 /* The golden still life (same framing and size as hero-kitchen@2x.jpg, so the positioning in styles.css holds).
@@ -47,6 +100,12 @@ header h2 { color: var(--ink); opacity: 0.62; }
 /* Solid white laurels and a white App Store glyph (no icon tile), dark text, as on the store screenshots. */
 .award-mini { background-image: url(gfx/award-header@2x.png?v=glyph2); }
 .award-mini p { color: var(--ink); }
+/* In dark mode the veil darkens the hero to brown behind the awards, so their labels (and the "Featured by Apple" line) turn white
+   like the laurels. Phones keep the hero fully orange (see above), so the dark label stays there. */
+@media (prefers-color-scheme: dark) and (min-width: 568px) {
+  .award-mini p { color: #fff; }
+  .hero-awards-label { color: rgb(255 255 255 / 0.84); }
+}
 
 /* ---------- Floating nav over the yellow hero ---------- */
 
@@ -100,7 +159,7 @@ header h2 { color: var(--ink); opacity: 0.62; }
 /* Wider screens only: on phones every section heading keeps the 40px from styles.css. */
 @media (min-width: 568px) {
   .duo-section:not(.watch-section) h2 { margin-top: 36px; }
-  .watch-section h2 { margin-top: 144px; }
+  .watch-section h2 { margin-top: 88px; }
 }
 /* The image is min(960px, page width) wide and empty under the phone: below the shadow for the last
    9% of its width in light mode, below the phone for the last 19.5% in dark mode. Pull up into it. */
@@ -167,4 +226,20 @@ header h2 { color: var(--ink); opacity: 0.62; }
 
 @media (prefers-reduced-motion: reduce) {
   .spline-loader-spinner::before { animation: none; }
+}
+
+/* ---------- Review authors: iOS secondary label style, no dash ---------- */
+
+.review h2 {
+  opacity: 1;
+  color: rgb(60 60 67 / 0.6);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+@media (prefers-color-scheme: dark) {
+  .review h2 { color: rgb(235 235 245 / 0.6); }
+}
+@media (max-width: 567px) {
+  .review h2 { font-size: 13px; }
 }

@@ -1053,7 +1053,7 @@ section {
 .review-grid {
   max-width: 1090px;
   /* Room between the laurels and the reviews under them. */
-  margin-top: 56px;
+  margin-top: 24px;
   margin-bottom: 0;
   text-align: left;
 }

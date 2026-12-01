@@ -2332,10 +2332,10 @@ p {
   .watch-trio img { width: min(280px, 78vw); }
 }
 
-/* Taste a few recipes: a fixed row of recipe cards (the app's small plan card, as on
-   recipe.plantry.app) that link into the recipe library. Written by MealPlan's
+/* A few recipes under the chefs' "…and many more in the app!": a fixed row of recipe cards (the
+   app's small plan card, as on recipe.plantry.app) that link into the recipe library. Written by MealPlan's
    Scripts/recipe-share/featured.py. */
-.recipes-taste { padding: 0 24px; box-sizing: border-box; width: 100%; }
+.recipes-taste { display: flex; flex-direction: column; align-items: center; padding: 0 24px; box-sizing: border-box; width: 100%; }
 
 .recipe-tiles {
   list-style: none;
@@ -2377,10 +2377,12 @@ p {
   font-size: 14px;
   line-height: 1.3;
   font-weight: 500;
-  /* Whole names: long ones take a third and fourth line, and long words may hyphenate. */
+  /* Two lines at most; a longer name ends in an ellipsis. */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
   overflow-wrap: break-word;
-  -webkit-hyphens: auto;
-  hyphens: auto;
 }
 
 .recipe-tile-time { flex: none; display: inline-flex; align-items: center; gap: 3px; font-size: 13px; line-height: 1.3; opacity: 0.7; }

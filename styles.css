@@ -159,6 +159,13 @@ html:lang(ja),
 .nav-show-mobile { display: none; }
 .nav-hide-mobile { display: inline; }
 
+/* The Recipes link joins the nav only where every language's row still fits the pill
+   (French is the longest); below that the footer and the start page's recipe row link there. */
+.nav-recipes { display: none; }
+@media (min-width: 1040px) {
+  .nav-recipes { display: inline; }
+}
+
 /* Section jump links — hidden only on mobile */
 @media (max-width: 567px) {
   .nav-jump { display: none; }

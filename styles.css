@@ -2335,7 +2335,10 @@ p {
 /* A few recipes under the chefs' "…and many more in the app!": a fixed row of recipe cards (the
    app's small plan card, as on recipe.plantry.app) that link into the recipe library. Written by MealPlan's
    Scripts/recipe-share/featured.py. */
-.recipes-taste { display: flex; flex-direction: column; align-items: center; padding: 0 24px; box-sizing: border-box; width: 100%; }
+.recipes-taste { display: flex; flex-direction: column; align-items: center; padding: 0 20px; box-sizing: border-box; width: 100%; }
+/* The recipe site's gutters, so the cards come out the same width at every window size. */
+@media (min-width: 640px) { .recipes-taste { padding: 0 28px; } }
+@media (min-width: 1000px) { .recipes-taste { padding: 0 40px; } }
 
 .recipe-tiles {
   list-style: none;
@@ -2344,9 +2347,17 @@ p {
   width: 100%;
   max-width: 1100px;
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 20px;
+  /* recipe.plantry.app's card grid: the same 1100 column, 2 / 3 / 4 / 5 columns at the same
+     widths, the same gaps, so the cards are the same size; one full row (two on a phone). */
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  gap: 16px;
+  --cols: 2;
 }
+.recipe-tiles li:nth-child(n+5) { display: none; }
+@media (min-width: 522px) { .recipe-tiles { --cols: 3; } .recipe-tiles li:nth-child(n+4) { display: none; } }
+@media (min-width: 640px) { .recipe-tiles { gap: 20px; } }
+@media (min-width: 836px) { .recipe-tiles { --cols: 4; } .recipe-tiles li:nth-child(4) { display: flex; } }
+@media (min-width: 1060px) { .recipe-tiles { --cols: 5; } .recipe-tiles li:nth-child(5) { display: flex; } }
 
 .recipe-tiles li { display: flex; }
 
@@ -2397,12 +2408,8 @@ p {
 a.card.chef { display: block; }
 a.card.chef:hover { transform: translateY(-4px); }
 
-@media (max-width: 999px) {
-  .recipe-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 680px; }
-}
 
 @media (max-width: 567px) {
-  .recipe-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .recipes-taste-links { flex-direction: column; align-self: stretch; gap: 12px; margin-top: 28px; }
 }
 

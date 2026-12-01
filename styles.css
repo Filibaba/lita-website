@@ -2377,6 +2377,10 @@ p {
   text-align: left;
   text-decoration: none;
   color: #000;
+  /* Text drawn as recipe.plantry.app draws it (grayscale antialiasing), so the 500 weight
+     reads as light as it does there. */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   /* The recipe's accent washed over the card, 20% (30% in dark), as on recipe.plantry.app. */
   background: linear-gradient(color-mix(in srgb, var(--tint) 20%, transparent), color-mix(in srgb, var(--tint) 20%, transparent)), #fff;
 }
@@ -2400,7 +2404,7 @@ p {
   overflow: hidden;
 }
 
-.recipe-tile-time { flex: none; display: inline-flex; align-items: center; gap: 3px; font-size: 13px; line-height: 1.3; }
+.recipe-tile-time { flex: none; display: inline-flex; align-items: center; gap: 3px; font-size: 13px; font-weight: 400; line-height: 1.3; }
 .recipe-tile-time svg { width: 11px; height: 11px; }
 
 .recipes-taste-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 40px 0 24px; }

@@ -108,7 +108,8 @@ html:lang(ja),
 }
 
 .floating-nav.is-scrolled {
-  max-width: 980px;
+  /* As wide as recipe.plantry.app's bar (and the page's 1100 card row). */
+  max-width: 1100px;
   -webkit-backdrop-filter: blur(24px) saturate(180%);
   backdrop-filter: blur(24px) saturate(180%);
   background: rgba(20, 31, 51, 0.78);
@@ -1032,7 +1033,7 @@ section {
 	position: relative;
 	display: inline-block;
 	vertical-align: top;
-	margin: 16px 28px;
+	margin: 35px;
 	width: 290px;
   text-align: left;
 }
@@ -1059,7 +1060,7 @@ section {
 	position: relative;
 	display: inline-block;
 	vertical-align: top;
-	margin: 16px 28px;
+	margin: 35px;
 	width: 290px;
   text-align: left;
 }

@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>De korte versie</h2>
     <p>Je recepten, maaltijdplannen en boodschappenlijsten worden op je apparaat bewaard, niet op onze servers. Er zijn geen accounts, dus er is niets om op in te loggen.</p>
-    <p>We verzamelen anonieme gebruiksstatistieken om te zien welke functies echt gebruikt worden. Het enige dat je apparaat verlaat, is een koelkastfoto in Restjes, die verstuurd wordt om door een AI-model gelezen te worden en daarna niet bewaard wordt. We verkopen geen gegevens, we hebben geen advertenties en we gebruiken geen advertentie-id's.</p>
+    <p>We verzamelen anonieme gebruiksstatistieken om te zien welke functies echt gebruikt worden. Een paar dingen verlaten je apparaat, en alleen als jij erom vraagt: een koelkastfoto in Restjes, een kookboekpagina die Plantry zelf niet kan lezen, de details van een recept dat je bewaart en, met Premium, een recept om te vertalen of een foto om te laten maken. Hieronder lees je per geval hoe dat werkt, en de foto's worden daarna niet bewaard. We verkopen geen gegevens, we hebben geen advertenties en we gebruiken geen advertentie-id's.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Camera, microfoon en spraak</h2>
       <p>Plantry vraagt hier alleen om wanneer je de functies gebruikt die ze nodig hebben, en je kunt nee zeggen en toch de rest van de app gebruiken.</p>
-      <p><b>Camera.</b> Wordt gebruikt om je koelkast te fotograferen in de Restjes-flow, om foto's toe te voegen aan je eigen recepten en, als je dat wilt, om handgebaren te herkennen terwijl je kookt. Het herkennen van gebaren gebeurt volledig op je apparaat, en die beeldframes worden nooit bewaard of geüpload. Foto's die je aan je eigen recepten toevoegt, blijven ook op je apparaat. De koelkastfoto's zijn de enige uitzondering, en het volgende deel vertelt precies wat daarmee gebeurt.</p>
+      <p><b>Camera.</b> Wordt gebruikt om je koelkast te fotograferen in de Restjes-flow en de kookboekpagina's die je scant, om foto's toe te voegen aan je eigen recepten en, als je dat wilt, om handgebaren te herkennen terwijl je kookt. Het herkennen van gebaren gebeurt volledig op je apparaat, en die beeldframes worden nooit bewaard of geüpload. Foto's die je aan je eigen recepten toevoegt, blijven ook op je apparaat, tenzij je er met Premium een laat opschonen. Koelkastfoto's en kookboekpagina's zijn de uitzonderingen, en de delen hieronder vertellen precies wat daarmee gebeurt.</p>
       <p><b>Microfoon en spraakherkenning.</b> Wordt gebruikt voor korte spraakcommando's in de schermvullende modus, zoals 'next' of 'start timer'. De herkenning gebeurt op het apparaat. De audio wordt niet bewaard en niet geüpload, en gaat niet naar de servers van Apple en ook niet naar die van ons.</p>
       <p><b>Fotobibliotheek.</b> Wordt alleen gevraagd wanneer je een afbeelding of video bewaart die Plantry gemaakt heeft, bijvoorbeeld een maaltijdplan dat je wilt delen. Plantry schrijft naar je bibliotheek en leest er niet uit.</p>
 
@@ -158,11 +158,25 @@
       <p>Wanneer je je koelkast fotografeert in de Restjes-flow, moet de foto je apparaat verlaten om gelezen te kunnen worden. Dit is de hele route die hij aflegt.</p>
       <p>Plantry verkleint de foto, stuurt hem naar onze eigen server op scan.plantry.app, en die server stuurt hem door naar Claude, een AI-model van Anthropic, dat de foto leest en antwoordt met een lijst met ingrediëntnamen. Die namen komen terug naar je apparaat, en daarmee heeft de foto zijn werk gedaan.</p>
       <p><b>We bewaren de foto niet.</b> Hij wordt niet opgeslagen op onze server, hij komt niet in je Plantry-bibliotheek terecht tenzij je hem zelf aan een recept toevoegt, en hij wordt niet gebruikt om een model te trainen. Wat wel bewaard wordt, is de lijst met ingrediëntnamen, op je apparaat, in de Restjes-lijst die je kunt aanpassen of leegmaken wanneer je wilt.</p>
-      <p>Het verzoek bevat ook je App Store-aankoopbewijs, omdat het herkennen van ingrediënten een Premium-functie is en de server dat moet controleren voordat hij het werk doet. Dat aankoopbewijs zegt of een abonnement actief is en verder niets over jou.</p>
+      <p>Het verzoek bevat ook je App Store-aankoopbewijs of, als je geen Premium hebt, Apples ondertekende bewijs dat je Plantry hebt gedownload (een zogeheten AppTransaction). De server gebruikt die om te controleren of je een abonnement hebt en om te tellen hoeveel gratis foto's je hebt gebruikt. Geen van beide bevat je naam of e-mailadres.</p>
+
+      <h2>Kookboekpagina's scannen</h2>
+      <p>Als je een pagina uit een kookboek fotografeert, gedrukt of handgeschreven, leest Plantry die eerst op je apparaat. Alleen als het resultaat vol leesfouten lijkt te zitten, zoals vaak bij handschrift, verkleint Plantry de foto en stuurt hem naar scan.plantry.app, waar Claude de pagina leest en het recept teruggeeft. Het recept wordt op je apparaat bewaard.</p>
+      <p><b>We bewaren de foto niet.</b> Hij wordt niet op onze server opgeslagen en niet gebruikt om een model te trainen. Het verzoek bevat hetzelfde aankoopbewijs of dezelfde AppTransaction als een koelkastfoto, zodat de server kan tellen hoeveel gratis pagina's je hebt gebruikt.</p>
+
+      <h2>Receptdetails</h2>
+      <p>Als je een recept bewaart, kan Plantry de foto, de ingrediënten en de stappen naar scan.plantry.app sturen, waar Claude uitzoekt wat voor gerecht het is, wat erin zit (bijvoorbeeld of het veganistisch of glutenvrij is), hoe lang het duurt om te koken en of het warm wordt opgediend, waardoor er een sliertje stoom boven de foto komt. De antwoorden worden met het recept op je apparaat bewaard, en de foto blijft niet op onze server. Het verzoek bevat hetzelfde aankoopbewijs of dezelfde AppTransaction, en het is gratis voor iedereen.</p>
 
       <h2>Recepten bewaren van het web en van sociale video's</h2>
       <p>Wanneer je een recept van een website bewaart, haalt Plantry die pagina op om het recept eruit te kunnen lezen. De site waarvan je bewaart, ziet een verzoek, net als van welke browser dan ook.</p>
-      <p>Een kookreel of een TikTok bewaren gaat via onze eigen server op media.plantry.app, die het bericht ophaalt en de video en de tekst daarbij terugstuurt. Wij sturen die server de link die je gedeeld hebt en niets over jou. Het uiteindelijke recept wordt op je apparaat bewaard.</p>
+      <p>Een kookreel of een TikTok bewaren gaat via onze eigen server op media.plantry.app, die het bericht ophaalt en de video en de tekst daarbij terugstuurt. Wij sturen die server de link die je gedeeld hebt en niets over jou. Het uiteindelijke recept wordt op je apparaat bewaard. Heeft een reel of TikTok geen uitgeschreven stappen, dan haalt Plantry ze uit wat er in de video wordt gezegd en getoond, en dat gebeurt op je apparaat.</p>
+      <p>Recepten importeren uit een exportbestand van Mela of Paprika gebeurt helemaal op je apparaat. Er wordt niets geüpload.</p>
+
+      <h2>Recepten vertalen</h2>
+      <p>Als een recept dat je bewaart in een andere taal is geschreven, vertaalt Plantry het naar de jouwe. Met Premium gaan de woorden van het recept (de naam, de inleiding, de ingrediënten en de stappen) naar onze eigen server op media.plantry.app, die ze laat vertalen door een AI-model van OpenAI en de vertaling terugstuurt. Hoeveelheden en eenheden blijven op je apparaat, en het verzoek bevat je App Store-aankoopbewijs, zodat de server je abonnement kan controleren. Zonder Premium vertaalt Plantry op je apparaat met Apple Intelligence, als je apparaat en je taal dat ondersteunen, en wordt er niets verstuurd. Je zet vertalen uit onder Instellingen &rarr; Recepten.</p>
+
+      <h2>Receptfoto's met Premium</h2>
+      <p>Met Premium kan Plantry de foto van een recept opschonen, of er een maken voor een recept zonder foto. Om op te schonen gaat de foto, met de naam en de ingrediënten van het recept, naar media.plantry.app; voor een nieuwe foto gaan alleen de naam en de ingrediënten mee. De server laat de afbeelding maken door een beeldmodel van OpenAI en stuurt hem terug, en Plantry bewaart hem met het recept op je apparaat. Het verzoek bevat ook je App Store-aankoopbewijs, zodat de server je abonnement kan controleren.</p>
 
       <h2>Abonnementen en betalingen</h2>
       <p>Plantry Premium wordt verkocht via de in-app aankopen van Apple. Apple handelt de betaling af en laat de app weten of een abonnement actief is. Wij zien of bewaren nooit je kaartgegevens, je factuuradres of je Apple-account. Terugbetalingen zijn aan Apple, op <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Schrijf je ons, dan bewaren we je bericht en je adres zodat we kunnen antwoorden en kunnen opvolgen als hetzelfde probleem terugkomt. We zetten je niet op een mailinglijst op grond van een supportmail, en we geven je adres niet door.</p>
 
       <h2>Wie er verder bij betrokken zijn</h2>
-      <p>De volledige lijst met derde partijen: <b>Apple</b>, voor de App Store, betalingen en iCloud; <b>TelemetryDeck</b>, voor de anonieme statistieken hierboven; <b>Anthropic</b>, waarvan het model Claude een koelkastfoto leest wanneer je Restjes gebruikt; en de <b>websites en sociale platforms waarvan je zelf kiest om een recept te bewaren</b>. Er zijn geen advertentienetwerken, geen datahandelaren en geen trackingpixels van sociale media.</p>
+      <p>De volledige lijst met derde partijen: <b>Apple</b>, voor de App Store, betalingen en iCloud; <b>TelemetryDeck</b>, voor de anonieme statistieken hierboven; <b>Anthropic</b>, waarvan het model Claude voor onze scanserver koelkastfoto's en kookboekpagina's leest en receptdetails uitzoekt; <b>OpenAI</b>, waarvan de modellen voor onze mediaserver recepten vertalen en receptfoto's maken; en de <b>websites en sociale platforms waarvan je zelf kiest om een recept te bewaren</b>. Er zijn geen advertentienetwerken, geen datahandelaren en geen trackingpixels van sociale media.</p>
       <p>We verkopen, verhuren of ruilen geen persoonsgegevens, en dat hebben we ook nooit gedaan.</p>
 
       <h2>Kinderen</h2>

@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>Kortversjonen</h2>
     <p>Oppskriftene, matplanene og handlelistene dine lagres på enheten din, ikke på serverne våre. Det finnes ingen kontoer, så det er ingenting å logge inn på.</p>
-    <p>Vi samler inn anonym bruksstatistikk for å se hvilke funksjoner som faktisk brukes. Det eneste som forlater enheten din, er et kjøleskapsbilde i Rester, som sendes for å bli lest av en AI-modell og ikke lagres etterpå. Vi selger ingen opplysninger, vi har ingen annonsering, og vi bruker ingen annonse-ID-er.</p>
+    <p>Vi samler inn anonym bruksstatistikk for å se hvilke funksjoner som faktisk brukes. Noen få ting forlater enheten din, og bare når du ber om det: et kjøleskapsbilde i Rester, en kokebokside Plantry ikke kan lese selv, detaljene i en oppskrift du lagrer og, med Premium, en oppskrift som skal oversettes eller et bilde som skal lages. Hvert av dem er beskrevet nedenfor, og bildene lagres ikke etterpå. Vi selger ingen opplysninger, vi har ingen annonsering, og vi bruker ingen annonse-ID-er.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Kamera, mikrofon og tale</h2>
       <p>Plantry ber om disse bare når du bruker funksjonene som trenger dem, og du kan si nei og likevel bruke resten av appen.</p>
-      <p><b>Kamera.</b> Brukes til å fotografere kjøleskapet i Rester-flyten, til å legge bilder til dine egne oppskrifter og, hvis du vil, til å registrere håndbevegelser mens du lager mat. Gjenkjenningen av bevegelser skjer helt på enheten din, og de bilderutene lagres eller lastes aldri opp. Bilder du legger til i dine egne oppskrifter, blir også værende på enheten din. Kjøleskapsbildene er det eneste unntaket, og neste avsnitt forteller nøyaktig hva som skjer med dem.</p>
+      <p><b>Kamera.</b> Brukes til å fotografere kjøleskapet i Rester-flyten og kokeboksidene du skanner, til å legge bilder til dine egne oppskrifter og, hvis du vil, til å registrere håndbevegelser mens du lager mat. Gjenkjenningen av bevegelser skjer helt på enheten din, og de bilderutene lagres eller lastes aldri opp. Bilder du legger til i dine egne oppskrifter, blir også værende på enheten din, med mindre du ber Premium om å rydde opp i et av dem. Kjøleskapsbilder og kokeboksider er unntakene, og avsnittene nedenfor forteller nøyaktig hva som skjer med dem.</p>
       <p><b>Mikrofon og talegjenkjenning.</b> Brukes til korte talekommandoer i fullskjermmodus, som «next» eller «start timer». Gjenkjenningen skjer på enheten. Lyden lagres ikke og lastes ikke opp, og den går verken til Apples servere eller til våre.</p>
       <p><b>Bildebibliotek.</b> Plantry ber om det bare når du lagrer et bilde eller en video som Plantry har laget, for eksempel en matplan du vil dele. Plantry skriver til biblioteket ditt og leser ikke fra det.</p>
 
@@ -158,11 +158,25 @@
       <p>Når du fotograferer kjøleskapet i Rester-flyten, må bildet forlate enheten din for å kunne leses. Slik ser hele veien ut.</p>
       <p>Plantry krymper bildet, sender det til vår egen server på scan.plantry.app, og den serveren sender det videre til Claude, en AI-modell fra Anthropic, som leser bildet og svarer med en liste over ingrediensnavn. Navnene kommer tilbake til enheten din, og da har bildet gjort jobben sin.</p>
       <p><b>Vi lagrer ikke bildet.</b> Det lagres ikke på serveren vår, det havner ikke i Plantry-biblioteket ditt med mindre du selv legger det i en oppskrift, og det brukes ikke til å trene opp noen modell. Det som lagres, er listen med ingrediensnavn, på enheten din, i Rester-listen som du kan endre eller tømme når du vil.</p>
-      <p>Forespørselen inneholder også App Store-kvitteringen din, fordi ingrediensgjenkjenning er en Premium-funksjon og serveren må kontrollere det før den gjør jobben. Kvitteringen sier om et abonnement er aktivt, og ingenting annet om deg.</p>
+      <p>Forespørselen inneholder også App Store-kvitteringen din eller, hvis du ikke har Premium, Apples signerte bekreftelse på at du har lastet ned Plantry (en såkalt AppTransaction). Serveren bruker dem til å sjekke om du abonnerer, og til å telle hvor mange gratisbilder du har brukt. Ingen av dem inneholder navnet eller e-postadressen din.</p>
+
+      <h2>Å skanne kokeboksider</h2>
+      <p>Når du tar bilde av en side i en kokebok, trykt eller håndskrevet, leser Plantry den først på enheten din. Bare når resultatet ser feillest ut, slik det ofte gjør med håndskrift, krymper Plantry bildet og sender det til scan.plantry.app, der Claude leser siden og svarer med oppskriften. Oppskriften lagres på enheten din.</p>
+      <p><b>Vi lagrer ikke bildet.</b> Det lagres ikke på serveren vår, og det brukes ikke til å trene opp noen modell. Forespørselen inneholder den samme kvitteringen eller AppTransaction som et kjøleskapsbilde, slik at serveren kan telle hvor mange gratissider du har brukt.</p>
+
+      <h2>Oppskriftsdetaljer</h2>
+      <p>Når du lagrer en oppskrift, kan Plantry sende bildet, ingrediensene og trinnene til scan.plantry.app, der Claude finner ut hva slags rett det er, hva den inneholder (for eksempel om den er vegansk eller glutenfri), hvor lang tid den tar å lage, og om den serveres varm, noe som gir bildet en liten dampsky. Svarene lagres sammen med oppskriften på enheten din, og bildet blir ikke lagret på serveren vår. Forespørselen inneholder den samme kvitteringen eller AppTransaction, og det er gratis for alle.</p>
 
       <h2>Å lagre oppskrifter fra nettet og fra sosiale videoer</h2>
       <p>Når du lagrer en oppskrift fra et nettsted, henter Plantry den siden for å kunne lese ut oppskriften. Nettstedet du lagrer fra, ser en forespørsel, akkurat som fra en hvilken som helst nettleser.</p>
-      <p>Å lagre en matlagingsreel eller en TikTok går via vår egen server på media.plantry.app, som henter innlegget og sender tilbake videoen og teksten som følger med. Vi sender den serveren lenken du delte, og ingenting om deg. Den ferdige oppskriften lagres på enheten din.</p>
+      <p>Å lagre en matlagingsreel eller en TikTok går via vår egen server på media.plantry.app, som henter innlegget og sender tilbake videoen og teksten som følger med. Vi sender den serveren lenken du delte, og ingenting om deg. Den ferdige oppskriften lagres på enheten din. Når en reel eller TikTok ikke har noen skrevne trinn, plukker Plantry dem opp fra det som blir sagt og vist i videoen, og det skjer på enheten din.</p>
+      <p>Når du importerer oppskrifter fra en eksportfil fra Mela eller Paprika, skjer alt på enheten din. Ingenting blir lastet opp.</p>
+
+      <h2>Å oversette oppskrifter</h2>
+      <p>Når en oppskrift du lagrer, er skrevet på et annet språk, oversetter Plantry den til ditt. Med Premium sendes ordene i oppskriften (navnet, innledningen, ingrediensene og trinnene) til vår egen server på media.plantry.app, som lar en AI-modell fra OpenAI oversette dem og sender oversettelsen tilbake. Mengder og enheter blir værende på enheten din, og forespørselen inneholder App Store-kvitteringen din, slik at serveren kan sjekke abonnementet ditt. Uten Premium oversetter Plantry på enheten din med Apple Intelligence, der enheten og språket ditt støttes, og ingenting sendes. Du kan slå av oversettelse under Innstillinger &rarr; Oppskrifter.</p>
+
+      <h2>Oppskriftsbilder med Premium</h2>
+      <p>Med Premium kan Plantry rydde opp i bildet til en oppskrift, eller lage et til en oppskrift som ikke har noe. Ved opprydding sendes bildet, sammen med navnet og ingrediensene i oppskriften, til media.plantry.app; for et nytt bilde sendes bare navnet og ingrediensene. Serveren lar en bildemodell fra OpenAI lage bildet og sender det tilbake, og Plantry lagrer det sammen med oppskriften på enheten din. Forespørselen inneholder også App Store-kvitteringen din, slik at serveren kan sjekke abonnementet ditt.</p>
 
       <h2>Abonnement og betalinger</h2>
       <p>Plantry Premium selges via Apples kjøp i appen. Apple håndterer betalingen og forteller appen om et abonnement er aktivt. Vi ser eller lagrer aldri kortopplysningene dine, faktureringsadressen din eller Apple-kontoen din. Refusjoner er det Apple som gir, på <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Skriver du til oss, lagrer vi meldingen din og adressen din slik at vi kan svare og følge opp hvis det samme problemet kommer tilbake. Vi legger deg ikke til i noen e-postliste på grunnlag av en support-e-post, og vi gir ikke adressen din videre.</p>
 
       <h2>Hvem andre er involvert</h2>
-      <p>Den fullstendige listen over tredjeparter: <b>Apple</b>, for App Store, betalinger og iCloud; <b>TelemetryDeck</b>, for den anonyme statistikken ovenfor; <b>Anthropic</b>, med modellen Claude som leser et kjøleskapsbilde når du bruker Rester; og de <b>nettstedene og sosiale plattformene du selv velger å lagre en oppskrift fra</b>. Det finnes ingen annonsenettverk, ingen datameglere og ingen sporingspiksler fra sosiale medier.</p>
+      <p>Den fullstendige listen over tredjeparter: <b>Apple</b>, for App Store, betalinger og iCloud; <b>TelemetryDeck</b>, for den anonyme statistikken ovenfor; <b>Anthropic</b>, med modellen Claude som leser kjøleskapsbilder og kokeboksider og finner oppskriftsdetaljer for skanneserveren vår; <b>OpenAI</b>, med modeller som oversetter oppskrifter og lager oppskriftsbilder for medieserveren vår; og de <b>nettstedene og sosiale plattformene du selv velger å lagre en oppskrift fra</b>. Det finnes ingen annonsenettverk, ingen datameglere og ingen sporingspiksler fra sosiale medier.</p>
       <p>Vi selger, leier ut eller bytter ikke personopplysninger, og det har vi aldri gjort.</p>
 
       <h2>Barn</h2>

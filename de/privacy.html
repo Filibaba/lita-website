@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>Die Kurzfassung</h2>
     <p>Deine Rezepte, Essenspläne und Einkaufslisten liegen auf deinem Gerät, nicht auf unseren Servern. Es gibt keine Konten, also gibt es nichts, wo wir dich anmelden könnten.</p>
-    <p>Wir erheben anonyme Nutzungsdaten, um zu sehen, welche Funktionen tatsächlich genutzt werden. Das Einzige, was dein Gerät verlässt, ist ein Kühlschrankfoto im Reste-Ablauf, das zum Auslesen an ein KI-Modell geht und danach nicht aufbewahrt wird. Wir verkaufen keine Daten, schalten keine Werbung und verwenden keine Werbe-IDs.</p>
+    <p>Wir erheben anonyme Nutzungsdaten, um zu sehen, welche Funktionen tatsächlich genutzt werden. Ein paar Dinge verlassen dein Gerät, und nur, wenn du darum bittest: ein Kühlschrankfoto im Reste-Ablauf, eine Kochbuchseite, die Plantry nicht selbst lesen kann, die Details eines Rezepts, das du speicherst, und mit Premium ein Rezept zum Übersetzen oder ein Foto, das erstellt werden soll. Jeder dieser Fälle wird unten beschrieben, und die Fotos werden danach nicht aufbewahrt. Wir verkaufen keine Daten, schalten keine Werbung und verwenden keine Werbe-IDs.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Kamera, Mikrofon und Sprache</h2>
       <p>Plantry fragt danach nur, wenn du die Funktionen nutzt, die sie brauchen, und du kannst ablehnen und den Rest der App trotzdem verwenden.</p>
-      <p><b>Kamera.</b> Für Fotos vom Kühlschrank im Reste-Ablauf, für Bilder in deinen eigenen Rezepten und, wenn du magst, um beim Kochen Handgesten zu erkennen. Die Gestenerkennung läuft vollständig auf deinem Gerät, und diese Einzelbilder werden nie gespeichert oder hochgeladen. Bilder, die du deinen eigenen Rezepten hinzufügst, bleiben ebenfalls auf deinem Gerät. Die Kühlschrankfotos sind die eine Ausnahme, und der nächste Abschnitt sagt genau, was mit ihnen passiert.</p>
+      <p><b>Kamera.</b> Für Fotos vom Kühlschrank im Reste-Ablauf und von Kochbuchseiten, die du scannst, für Bilder in deinen eigenen Rezepten und, wenn du magst, um beim Kochen Handgesten zu erkennen. Die Gestenerkennung läuft vollständig auf deinem Gerät, und diese Einzelbilder werden nie gespeichert oder hochgeladen. Bilder, die du deinen eigenen Rezepten hinzufügst, bleiben ebenfalls auf deinem Gerät, es sei denn, du lässt eins mit Premium bereinigen. Kühlschrankfotos und Kochbuchseiten sind die Ausnahmen, und die Abschnitte unten sagen genau, was mit ihnen passiert.</p>
       <p><b>Mikrofon und Spracherkennung.</b> Für kurze Sprachbefehle im Vollbild-Kochmodus, etwa „weiter“ oder „Timer starten“. Die Erkennung läuft auf dem Gerät. Der Ton wird nicht gespeichert und nicht hochgeladen, und er geht weder an Apples Server noch an unsere.</p>
       <p><b>Fotomediathek.</b> Wird nur angefragt, wenn du ein Bild oder Video sicherst, das Plantry erstellt hat, etwa einen Essensplan zum Teilen. Plantry schreibt in deine Mediathek und liest nicht daraus.</p>
 
@@ -158,11 +158,25 @@
       <p>Wenn du im Reste-Ablauf deinen Kühlschrank fotografierst, muss dieses Foto dein Gerät verlassen, um gelesen zu werden. Das ist der ganze Weg.</p>
       <p>Plantry verkleinert das Foto, schickt es an unseren eigenen Server unter scan.plantry.app, und dieser Server gibt es an Claude weiter, ein KI-Modell von Anthropic, das es liest und eine Liste von Zutatennamen zurückgibt. Diese Namen kommen auf dein Gerät zurück, und damit hat das Foto seine Aufgabe erfüllt.</p>
       <p><b>Wir behalten das Foto nicht.</b> Es wird nicht auf unserem Server gespeichert, es landet nicht in deiner Plantry-Sammlung, sofern du es nicht selbst einem Rezept hinzufügst, und es wird nicht zum Trainieren eines Modells verwendet. Gespeichert wird die Liste der Zutatennamen, auf deinem Gerät, in der Reste-Liste, die du jederzeit ändern oder leeren kannst.</p>
-      <p>Die Anfrage enthält außerdem deinen App-Store-Beleg, denn das Erkennen von Zutaten ist eine Premium-Funktion, und der Server muss das prüfen, bevor er die Arbeit macht. Der Beleg sagt, ob ein Abo aktiv ist, und sonst nichts über dich.</p>
+      <p>Die Anfrage enthält außerdem deinen App-Store-Beleg oder, wenn du kein Premium hast, Apples signierten Nachweis, dass du Plantry geladen hast (eine sogenannte AppTransaction). Der Server prüft damit, ob du ein Abo hast, und zählt, wie viele kostenlose Fotos du schon genutzt hast. Keins von beiden enthält deinen Namen oder deine E-Mail-Adresse.</p>
+
+      <h2>Kochbuchseiten scannen</h2>
+      <p>Wenn du eine Kochbuchseite fotografierst, gedruckt oder handgeschrieben, liest Plantry sie zuerst auf deinem Gerät. Nur wenn das Ergebnis nach Lesefehlern aussieht, wie so oft bei Handschrift, verkleinert Plantry das Foto und schickt es an scan.plantry.app, wo Claude die Seite liest und das Rezept zurückgibt. Das Rezept wird auf deinem Gerät gespeichert.</p>
+      <p><b>Wir behalten das Foto nicht.</b> Es wird nicht auf unserem Server gespeichert und nicht zum Trainieren eines Modells verwendet. Die Anfrage enthält denselben Beleg oder dieselbe AppTransaction wie ein Kühlschrankfoto, damit der Server zählen kann, wie viele kostenlose Seiten du schon genutzt hast.</p>
+
+      <h2>Rezeptdetails</h2>
+      <p>Wenn du ein Rezept speicherst, kann Plantry sein Foto, seine Zutaten und Schritte an scan.plantry.app schicken, wo Claude herausfindet, was für ein Gericht es ist, was darin steckt (etwa ob es vegan oder glutenfrei ist), wie lange es zum Kochen braucht und ob es warm serviert wird, was seinem Foto eine kleine Dampfwolke gibt. Die Antworten werden mit dem Rezept auf deinem Gerät gespeichert, und das Foto wird nicht auf unserem Server behalten. Die Anfrage enthält denselben Beleg oder dieselbe AppTransaction, und das ist für alle kostenlos.</p>
 
       <h2>Rezepte aus dem Web und aus sozialen Videos speichern</h2>
       <p>Wenn du ein Rezept von einer Website speicherst, ruft Plantry diese Seite ab, um das Rezept daraus zu lesen. Die Seite, von der du speicherst, sieht eine Anfrage, wie von jedem Browser auch.</p>
-      <p>Das Speichern eines Koch-Reels oder eines TikToks läuft über unseren eigenen Server unter media.plantry.app, der den Beitrag abruft und Video und Beschreibung zurückgibt. Wir senden diesem Server den Link, den du geteilt hast, und nichts über dich. Das fertige Rezept liegt auf deinem Gerät.</p>
+      <p>Das Speichern eines Koch-Reels oder eines TikToks läuft über unseren eigenen Server unter media.plantry.app, der den Beitrag abruft und Video und Beschreibung zurückgibt. Wir senden diesem Server den Link, den du geteilt hast, und nichts über dich. Das fertige Rezept liegt auf deinem Gerät. Hat ein Reel oder TikTok keine geschriebenen Schritte, holt Plantry sie aus dem, was im Video gesagt und gezeigt wird, und das passiert auf deinem Gerät.</p>
+      <p>Wenn du Rezepte aus einer Exportdatei von Mela oder Paprika importierst, passiert das vollständig auf deinem Gerät. Es wird nichts hochgeladen.</p>
+
+      <h2>Rezepte übersetzen</h2>
+      <p>Ist ein Rezept, das du speicherst, in einer anderen Sprache geschrieben, übersetzt Plantry es in deine. Mit Premium gehen die Worte des Rezepts (Name, Einleitung, Zutaten und Schritte) an unseren eigenen Server unter media.plantry.app, der sie von einem KI-Modell von OpenAI übersetzen lässt und die Übersetzung zurückschickt. Mengen und Einheiten bleiben auf deinem Gerät, und die Anfrage enthält deinen App-Store-Beleg, damit der Server dein Abo prüfen kann. Ohne Premium übersetzt Plantry auf deinem Gerät mit Apple Intelligence, wo dein Gerät und deine Sprache das unterstützen, und es wird nichts gesendet. Unter Einstellungen &rarr; Rezepte kannst du die Übersetzung ausschalten.</p>
+
+      <h2>Rezeptfotos mit Premium</h2>
+      <p>Mit Premium kann Plantry das Foto eines Rezepts bereinigen oder eins für ein Rezept ohne Foto erstellen. Zum Bereinigen geht das Foto zusammen mit Name und Zutaten des Rezepts an media.plantry.app, für ein neues Foto gehen nur Name und Zutaten dorthin. Der Server lässt das Bild von einem Bildmodell von OpenAI erstellen und schickt es zurück, und Plantry speichert es mit dem Rezept auf deinem Gerät. Die Anfrage enthält außerdem deinen App-Store-Beleg, damit der Server dein Abo prüfen kann.</p>
 
       <h2>Abos und Zahlungen</h2>
       <p>Plantry Premium wird über Apples In-App-Kauf verkauft. Apple wickelt die Zahlung ab und teilt der App mit, ob ein Abo aktiv ist. Wir sehen und speichern nie deine Kartendaten, deine Rechnungsadresse oder deinen Apple-Account. Erstattungen liegen bei Apple, unter <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Wenn du uns schreibst, behalten wir deine Nachricht und deine Adresse, um antworten und nachfassen zu können, falls dasselbe Problem wiederkommt. Aus einer Support-Mail nehmen wir dich in keinen Verteiler auf, und wir geben deine Adresse nicht weiter.</p>
 
       <h2>Wer sonst beteiligt ist</h2>
-      <p>Die vollständige Liste der Dritten: <b>Apple</b>, für App Store, Zahlungen und iCloud; <b>TelemetryDeck</b>, für die anonymen Daten oben; <b>Anthropic</b>, dessen Modell Claude ein Kühlschrankfoto liest, wenn du Reste nutzt; und die <b>Websites und sozialen Plattformen, von denen du selbst ein Rezept speicherst</b>. Es gibt keine Werbenetzwerke, keine Datenhändler und keine Tracking-Pixel sozialer Netzwerke.</p>
+      <p>Die vollständige Liste der Dritten: <b>Apple</b>, für App Store, Zahlungen und iCloud; <b>TelemetryDeck</b>, für die anonymen Daten oben; <b>Anthropic</b>, dessen Modell Claude für unseren Scan-Server Kühlschrankfotos und Kochbuchseiten liest und Rezeptdetails ermittelt; <b>OpenAI</b>, dessen Modelle für unseren Medienserver Rezepte übersetzen und Rezeptfotos erstellen; und die <b>Websites und sozialen Plattformen, von denen du selbst ein Rezept speicherst</b>. Es gibt keine Werbenetzwerke, keine Datenhändler und keine Tracking-Pixel sozialer Netzwerke.</p>
       <p>Wir verkaufen, vermieten oder tauschen keine personenbezogenen Daten, und das haben wir nie getan.</p>
 
       <h2>Kinder</h2>

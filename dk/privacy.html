@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>Kortversionen</h2>
     <p>Dine opskrifter, madplaner og indkøbslister gemmes på din enhed, ikke på vores servere. Der er ingen konti, så der er ingenting at logge ind på.</p>
-    <p>Vi indsamler anonym brugsstatistik for at se, hvilke funktioner der rent faktisk bliver brugt. Det eneste, der forlader din enhed, er et køleskabsbillede i Rester, som sendes for at blive læst af en AI-model og ikke gemmes bagefter. Vi sælger ingen oplysninger, vi har ingen annoncering, og vi bruger ingen annonce-id'er.</p>
+    <p>Vi indsamler anonym brugsstatistik for at se, hvilke funktioner der rent faktisk bliver brugt. Nogle få ting forlader din enhed, og kun når du selv beder om det: et køleskabsbillede i Rester, en kogebogsside, som Plantry ikke selv kan læse, detaljerne i en opskrift, du gemmer, og med Premium en opskrift, der skal oversættes, eller et billede, der skal laves. Hvert tilfælde er beskrevet nedenfor, og billederne gemmes ikke bagefter. Vi sælger ingen oplysninger, vi har ingen annoncering, og vi bruger ingen annonce-id'er.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Kamera, mikrofon og tale</h2>
       <p>Plantry beder kun om dem, når du bruger de funktioner, der har brug for dem, og du kan sige nej og alligevel bruge resten af appen.</p>
-      <p><b>Kamera.</b> Bruges til at fotografere køleskabet i Rester-flowet, til at lægge billeder til dine egne opskrifter og, hvis du vil, til at registrere håndbevægelser, mens du laver mad. Genkendelsen af bevægelser sker helt på din enhed, og de billeder bliver aldrig gemt eller uploadet. Billeder, du lægger til dine egne opskrifter, bliver også på din enhed. Køleskabsbillederne er den eneste undtagelse, og næste afsnit fortæller præcis, hvad der sker med dem.</p>
+      <p><b>Kamera.</b> Bruges til at fotografere køleskabet i Rester-flowet og de kogebogssider, du scanner, til at lægge billeder til dine egne opskrifter og, hvis du vil, til at registrere håndbevægelser, mens du laver mad. Genkendelsen af bevægelser sker helt på din enhed, og de billeder bliver aldrig gemt eller uploadet. Billeder, du lægger til dine egne opskrifter, bliver også på din enhed, medmindre du beder Premium om at rydde op i et af dem. Køleskabsbilleder og kogebogssider er undtagelserne, og afsnittene nedenfor fortæller præcis, hvad der sker med dem.</p>
       <p><b>Mikrofon og talegenkendelse.</b> Bruges til korte stemmekommandoer i fuldskærmstilstanden, som »next« eller »start timer«. Genkendelsen sker på enheden. Lyden gemmes ikke og uploades ikke, og den går hverken til Apples servere eller til vores.</p>
       <p><b>Billedbibliotek.</b> Bliver kun efterspurgt, når du gemmer et billede eller en video, som Plantry har lavet, for eksempel en madplan, du vil dele. Plantry skriver til dit bibliotek og læser ikke fra det.</p>
 
@@ -158,11 +158,25 @@
       <p>Når du fotograferer køleskabet i Rester-flowet, er billedet nødt til at forlade din enhed for at kunne blive læst. Sådan ser hele vejen ud.</p>
       <p>Plantry formindsker billedet, sender det til vores egen server på scan.plantry.app, og den server sender det videre til Claude, en AI-model fra Anthropic, som læser billedet og svarer med en liste med ingrediensnavne. Navnene kommer tilbage til din enhed, og så har billedet gjort sit.</p>
       <p><b>Vi gemmer ikke billedet.</b> Det bliver ikke lagret på vores server, det havner ikke i dit Plantry-bibliotek, medmindre du selv lægger det i en opskrift, og det bliver ikke brugt til at træne nogen model. Det, der bliver gemt, er listen med ingrediensnavne, på din enhed, i Rester-listen, som du kan ændre eller tømme, når du vil.</p>
-      <p>Forespørgslen indeholder også din App Store-kvittering, fordi ingrediensgenkendelse er en Premium-funktion, og serveren er nødt til at kontrollere det, før den gør arbejdet. Kvitteringen siger, om et abonnement er aktivt, og ikke noget andet om dig.</p>
+      <p>Forespørgslen indeholder også din App Store-kvittering eller, hvis du ikke har Premium, Apples signerede bevis på, at du har hentet Plantry (en såkaldt AppTransaction). Serveren bruger dem til at tjekke, om du abonnerer, og til at tælle, hvor mange gratis billeder du har brugt. Ingen af dem indeholder dit navn eller din e-mailadresse.</p>
+
+      <h2>Scanning af kogebogssider</h2>
+      <p>Når du fotograferer en side fra en kogebog, trykt eller håndskrevet, læser Plantry den først på din enhed. Kun når resultatet ser fejllæst ud, som det ofte gør med håndskrift, formindsker Plantry billedet og sender det til scan.plantry.app, hvor Claude læser siden og sender opskriften tilbage. Opskriften gemmes på din enhed.</p>
+      <p><b>Vi gemmer ikke billedet.</b> Det bliver ikke lagret på vores server, og det bruges ikke til at træne nogen model. Forespørgslen indeholder den samme kvittering eller AppTransaction som et køleskabsbillede, så serveren kan tælle, hvor mange gratis sider du har brugt.</p>
+
+      <h2>Opskriftsdetaljer</h2>
+      <p>Når du gemmer en opskrift, kan Plantry sende dens billede, ingredienser og trin til scan.plantry.app, hvor Claude finder ud af, hvilken slags ret det er, hvad den indeholder (for eksempel om den er vegansk eller glutenfri), hvor lang tid den tager at lave, og om den serveres varm, hvilket giver billedet en let dampsky. Svarene gemmes sammen med opskriften på din enhed, og billedet bliver ikke gemt på vores server. Forespørgslen indeholder den samme kvittering eller AppTransaction, og det er gratis for alle.</p>
 
       <h2>At gemme opskrifter fra nettet og fra sociale videoer</h2>
       <p>Når du gemmer en opskrift fra et websted, henter Plantry den side for at kunne læse opskriften ud af den. Sitet, du gemmer fra, ser en forespørgsel, præcis som fra en hvilken som helst browser.</p>
-      <p>At gemme en madlavningsreel eller en TikTok går via vores egen server på media.plantry.app, som henter opslaget og sender videoen og dens tekst tilbage. Vi sender den server det link, du delte, og ingenting om dig. Den færdige opskrift gemmes på din enhed.</p>
+      <p>At gemme en madlavningsreel eller en TikTok går via vores egen server på media.plantry.app, som henter opslaget og sender videoen og dens tekst tilbage. Vi sender den server det link, du delte, og ingenting om dig. Den færdige opskrift gemmes på din enhed. Når en reel eller TikTok ikke har nogen skrevne trin, samler Plantry dem op fra det, der bliver sagt og vist i videoen, og det sker på din enhed.</p>
+      <p>Når du importerer opskrifter fra en eksportfil fra Mela eller Paprika, sker det udelukkende på din enhed. Intet bliver uploadet.</p>
+
+      <h2>Oversættelse af opskrifter</h2>
+      <p>Når en opskrift, du gemmer, er skrevet på et andet sprog, oversætter Plantry den til dit. Med Premium sendes opskriftens ord (navnet, introduktionen, ingredienserne og trinnene) til vores egen server på media.plantry.app, som får dem oversat af en AI-model fra OpenAI og sender oversættelsen tilbage. Mængder og enheder bliver på din enhed, og forespørgslen indeholder din App Store-kvittering, så serveren kan tjekke dit abonnement. Uden Premium oversætter Plantry på din enhed med Apple Intelligence, hvor din enhed og dit sprog understøttes, og intet bliver sendt. Du kan slå oversættelse fra under Indstillinger &rarr; Opskrifter.</p>
+
+      <h2>Opskriftsbilleder med Premium</h2>
+      <p>Med Premium kan Plantry rydde op i en opskrifts billede eller lave et til en opskrift, der ikke har noget. Når et billede ryddes op, sendes det sammen med opskriftens navn og ingredienser til media.plantry.app; til et nyt billede sendes kun navnet og ingredienserne. Serveren får billedet lavet af en billedmodel fra OpenAI og sender det tilbage, og Plantry gemmer det sammen med opskriften på din enhed. Forespørgslen indeholder også din App Store-kvittering, så serveren kan tjekke dit abonnement.</p>
 
       <h2>Abonnementer og betalinger</h2>
       <p>Plantry Premium sælges via Apples køb i appen. Apple håndterer betalingen og fortæller appen, om et abonnement er aktivt. Vi ser eller gemmer aldrig dine kortoplysninger, din faktureringsadresse eller din Apple-konto. Tilbagebetalinger er Apples opgave, på <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Skriver du til os, gemmer vi din besked og din adresse, så vi kan svare og følge op, hvis det samme problem kommer igen. Vi føjer dig ikke til nogen mailingliste på baggrund af en supportmail, og vi giver ikke din adresse videre.</p>
 
       <h2>Hvem der ellers er involveret</h2>
-      <p>Den fuldstændige liste over tredjeparter: <b>Apple</b>, til App Store, betalinger og iCloud; <b>TelemetryDeck</b>, til den anonyme statistik ovenfor; <b>Anthropic</b>, hvis model Claude læser et køleskabsbillede, når du bruger Rester; og de <b>websteder og sociale platforme, du selv vælger at gemme en opskrift fra</b>. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels fra sociale medier.</p>
+      <p>Den fuldstændige liste over tredjeparter: <b>Apple</b>, til App Store, betalinger og iCloud; <b>TelemetryDeck</b>, til den anonyme statistik ovenfor; <b>Anthropic</b>, hvis model Claude læser køleskabsbilleder og kogebogssider og finder opskriftsdetaljer for vores scanningsserver; <b>OpenAI</b>, hvis modeller oversætter opskrifter og laver opskriftsbilleder for vores medieserver; og de <b>websteder og sociale platforme, du selv vælger at gemme en opskrift fra</b>. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels fra sociale medier.</p>
       <p>Vi sælger, udlejer eller bytter ikke personoplysninger, og det har vi aldrig gjort.</p>
 
       <h2>Børn</h2>

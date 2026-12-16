@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>La version courte</h2>
     <p>Tes recettes, tes menus de la semaine et tes listes de courses sont conservés sur ton appareil, pas sur nos serveurs. Il n’y a pas de compte, donc rien à quoi se connecter.</p>
-    <p>Nous recueillons des statistiques d’usage anonymes pour voir quelles fonctions servent vraiment. La seule chose qui quitte ton appareil, c’est une photo de frigo dans les Restes, envoyée pour être lue par un modèle d’IA puis non conservée. Nous ne vendons aucune donnée, nous n’avons pas de publicité et nous n’utilisons pas d’identifiants publicitaires.</p>
+    <p>Nous recueillons des statistiques d’usage anonymes pour voir quelles fonctions servent vraiment. Quelques éléments quittent ton appareil, et seulement quand tu le demandes&nbsp;: une photo de frigo dans les Restes, une page de livre de cuisine que Plantry ne sait pas lire seule, les détails d’une recette que tu enregistres et, avec Premium, une recette à traduire ou une photo à créer. Chacun est décrit ci-dessous, et les photos ne sont pas conservées ensuite. Nous ne vendons aucune donnée, nous n’avons pas de publicité et nous n’utilisons pas d’identifiants publicitaires.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Appareil photo, micro et voix</h2>
       <p>Plantry ne les demande que lorsque tu utilises les fonctions qui en ont besoin, et tu peux refuser tout en continuant à te servir du reste de l’app.</p>
-      <p><b>Appareil photo.</b> Sert à photographier ton frigo dans le parcours Restes, à ajouter des photos à tes propres recettes et, si tu le souhaites, à reconnaître les gestes de la main pendant que tu cuisines. La reconnaissance des gestes se fait entièrement sur ton appareil, et ces images ne sont jamais conservées ni envoyées. Les photos que tu ajoutes à tes recettes restent elles aussi sur ton appareil. Les photos de frigo sont la seule exception, et la section suivante dit exactement ce qui leur arrive.</p>
+      <p><b>Appareil photo.</b> Sert à photographier ton frigo dans le parcours Restes et les pages de livres de cuisine que tu scannes, à ajouter des photos à tes propres recettes et, si tu le souhaites, à reconnaître les gestes de la main pendant que tu cuisines. La reconnaissance des gestes se fait entièrement sur ton appareil, et ces images ne sont jamais conservées ni envoyées. Les photos que tu ajoutes à tes recettes restent elles aussi sur ton appareil, sauf si tu demandes à Premium d’en nettoyer une. Les photos de frigo et les pages de livres de cuisine sont les exceptions, et les sections ci-dessous disent exactement ce qui leur arrive.</p>
       <p><b>Micro et reconnaissance vocale.</b> Servent aux courtes commandes vocales du mode plein écran, comme «&nbsp;next&nbsp;» ou «&nbsp;start timer&nbsp;». La reconnaissance se fait sur l’appareil. L’audio n’est ni conservé ni envoyé, et ne part ni vers les serveurs d’Apple ni vers les nôtres.</p>
       <p><b>Photothèque.</b> N’est demandée que lorsque tu enregistres une image ou une vidéo créée par Plantry, par exemple un menu de la semaine que tu veux partager. Plantry écrit dans ta photothèque et n’y lit rien.</p>
 
@@ -158,11 +158,25 @@
       <p>Quand tu photographies ton frigo dans le parcours Restes, la photo doit quitter ton appareil pour pouvoir être lue. Voici tout le trajet qu’elle fait.</p>
       <p>Plantry réduit la photo, l’envoie à notre propre serveur sur scan.plantry.app, et ce serveur la transmet à Claude, un modèle d’IA d’Anthropic, qui lit la photo et répond par une liste de noms d’ingrédients. Ces noms reviennent sur ton appareil, et la photo a fait son travail.</p>
       <p><b>Nous ne gardons pas la photo.</b> Elle n’est pas stockée sur notre serveur, elle n’entre pas dans ta bibliothèque Plantry à moins que tu ne l’ajoutes toi-même à une recette, et elle ne sert pas à entraîner un modèle. Ce qui est conservé, c’est la liste des noms d’ingrédients, sur ton appareil, dans la liste Restes que tu peux modifier ou vider quand tu veux.</p>
-      <p>La requête contient aussi ton reçu d’achat App Store, parce que la reconnaissance des ingrédients est une fonction Premium et que le serveur doit le vérifier avant de faire le travail. Ce reçu dit si un abonnement est actif, et rien d’autre sur toi.</p>
+      <p>La requête contient aussi ton reçu d’achat App Store ou, si tu n’as pas Premium, l’attestation signée par Apple de ton téléchargement de Plantry (appelée AppTransaction). Le serveur s’en sert pour vérifier si tu es abonné et pour compter les photos gratuites que tu as utilisées. Ni l’un ni l’autre ne contient ton nom ou ton adresse e-mail.</p>
+
+      <h2>Scanner des pages de livres de cuisine</h2>
+      <p>Quand tu photographies une page de livre de cuisine, imprimée ou manuscrite, Plantry la lit d’abord sur ton appareil. Ce n’est que lorsque cette lecture semble erronée, comme c’est souvent le cas avec une écriture manuscrite, que Plantry réduit la photo et l’envoie à scan.plantry.app, où Claude lit la page et renvoie la recette. La recette est conservée sur ton appareil.</p>
+      <p><b>Nous ne gardons pas la photo.</b> Elle n’est pas stockée sur notre serveur, et elle ne sert pas à entraîner un modèle. La requête contient le même reçu ou la même AppTransaction qu’une photo de frigo, pour que le serveur puisse compter les pages gratuites que tu as utilisées.</p>
+
+      <h2>Détails des recettes</h2>
+      <p>Quand tu enregistres une recette, Plantry peut envoyer sa photo, ses ingrédients et ses étapes à scan.plantry.app, où Claude détermine de quel type de plat il s’agit, ce qu’il contient (par exemple s’il est végane ou sans gluten), combien de temps il faut pour le cuisiner et s’il se sert chaud, ce qui ajoute un filet de vapeur à sa photo. Les réponses sont conservées avec la recette sur ton appareil, et la photo n’est pas gardée sur notre serveur. La requête contient le même reçu ou la même AppTransaction, et c’est gratuit pour tout le monde.</p>
 
       <h2>Enregistrer des recettes du web et des vidéos sociales</h2>
       <p>Quand tu enregistres une recette depuis un site, Plantry va chercher cette page pour pouvoir y lire la recette. Le site voit une requête, comme il en verrait une de n’importe quel navigateur.</p>
-      <p>Enregistrer un reel de cuisine ou un TikTok passe par notre propre serveur sur media.plantry.app, qui va chercher la publication et renvoie la vidéo et le texte qui l’accompagne. Nous n’envoyons à ce serveur que le lien que tu as partagé, et rien sur toi. La recette finale est conservée sur ton appareil.</p>
+      <p>Enregistrer un reel de cuisine ou un TikTok passe par notre propre serveur sur media.plantry.app, qui va chercher la publication et renvoie la vidéo et le texte qui l’accompagne. Nous n’envoyons à ce serveur que le lien que tu as partagé, et rien sur toi. La recette finale est conservée sur ton appareil. Quand un reel ou un TikTok n’a pas d’étapes écrites, Plantry les retrouve dans ce qui est dit et montré dans la vidéo, directement sur ton appareil.</p>
+      <p>L’importation de recettes depuis un fichier d’exportation de Mela ou de Paprika se fait entièrement sur ton appareil. Rien n’est envoyé.</p>
+
+      <h2>Traduire des recettes</h2>
+      <p>Quand une recette que tu enregistres est écrite dans une autre langue, Plantry la traduit dans la tienne. Avec Premium, les mots de la recette (son nom, son introduction, ses ingrédients et ses étapes) sont envoyés à notre propre serveur sur media.plantry.app, qui les fait traduire par un modèle d’IA d’OpenAI et renvoie la traduction. Les quantités et les unités restent sur ton appareil, et la requête contient ton reçu App Store pour que le serveur puisse vérifier ton abonnement. Sans Premium, Plantry traduit sur ton appareil avec Apple Intelligence, lorsque ton appareil et ta langue le permettent, et rien n’est envoyé. Tu peux désactiver la traduction dans Réglages &rarr; Recettes.</p>
+
+      <h2>Photos de recettes avec Premium</h2>
+      <p>Avec Premium, Plantry peut nettoyer la photo d’une recette, ou en créer une pour une recette qui n’en a pas. Pour la nettoyer, la photo est envoyée avec le nom et les ingrédients de la recette à media.plantry.app&nbsp;; pour en créer une nouvelle, seuls le nom et les ingrédients sont envoyés. Le serveur fait créer l’image par un modèle d’image d’OpenAI et la renvoie, et Plantry la conserve avec la recette sur ton appareil. La requête contient aussi ton reçu App Store, pour que le serveur puisse vérifier ton abonnement.</p>
 
       <h2>Abonnements et paiements</h2>
       <p>Plantry Premium est vendu via les achats intégrés d’Apple. Apple encaisse le paiement et indique à l’app si un abonnement est actif. Nous ne voyons ni ne conservons jamais tes données de carte, ton adresse de facturation ou ton compte Apple. Les remboursements relèvent d’Apple, sur <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Si tu nous écris, nous conservons ton message et ton adresse pour pouvoir répondre et revenir vers toi si le même problème réapparaît. Un message d’assistance ne t’inscrit sur aucune liste de diffusion, et nous ne transmettons pas ton adresse.</p>
 
       <h2>Qui d’autre intervient</h2>
-      <p>La liste complète des tiers&nbsp;: <b>Apple</b>, pour l’App Store, les paiements et iCloud&nbsp;; <b>TelemetryDeck</b>, pour les statistiques anonymes ci-dessus&nbsp;; <b>Anthropic</b>, dont le modèle Claude lit une photo de frigo quand tu utilises les Restes&nbsp;; et les <b>sites et plateformes sociales depuis lesquels tu choisis toi-même d’enregistrer une recette</b>. Il n’y a ni régie publicitaire, ni courtier en données, ni pixel de suivi de réseau social.</p>
+      <p>La liste complète des tiers&nbsp;: <b>Apple</b>, pour l’App Store, les paiements et iCloud&nbsp;; <b>TelemetryDeck</b>, pour les statistiques anonymes ci-dessus&nbsp;; <b>Anthropic</b>, dont le modèle Claude lit les photos de frigo et les pages de livres de cuisine et détermine les détails des recettes pour notre serveur de scan&nbsp;; <b>OpenAI</b>, dont les modèles traduisent les recettes et créent des photos de recettes pour notre serveur multimédia&nbsp;; et les <b>sites et plateformes sociales depuis lesquels tu choisis toi-même d’enregistrer une recette</b>. Il n’y a ni régie publicitaire, ni courtier en données, ni pixel de suivi de réseau social.</p>
       <p>Nous ne vendons, ne louons et n’échangeons aucune donnée personnelle, et nous ne l’avons jamais fait.</p>
 
       <h2>Les enfants</h2>

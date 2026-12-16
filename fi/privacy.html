@@ -131,7 +131,7 @@
   <div class="policy-summary">
     <h2>Lyhyesti</h2>
     <p>Reseptisi, ruokalistasi ja ostoslistasi tallennetaan laitteellesi eikä palvelimillemme. Meillä ei ole käyttäjätilejä, joten mihinkään ei tarvitse kirjautua.</p>
-    <p>Keräämme nimettömiä käyttötilastoja nähdäksemme, mitä ominaisuuksia käytetään. Ainoa asia, joka lähtee laitteeltasi, on Tähteet-toiminnon jääkaappikuva: se lähetetään tekoälymallin luettavaksi, eikä sitä säilytetä sen jälkeen. Emme myy tietoja, meillä ei ole mainontaa, emmekä käytä mainostunnisteita.</p>
+    <p>Keräämme nimettömiä käyttötilastoja nähdäksemme, mitä ominaisuuksia käytetään. Muutama asia lähtee laitteeltasi, ja vain silloin, kun itse pyydät: Tähteet-toiminnon jääkaappikuva, keittokirjan sivu, jota Plantry ei osaa lukea itse, tallentamasi reseptin tiedot sekä Premiumilla käännettävä resepti tai teetettävä kuva. Kukin näistä kuvataan alla, eikä kuvia säilytetä jälkikäteen. Emme myy tietoja, meillä ei ole mainontaa, emmekä käytä mainostunnisteita.</p>
   </div>
 
   <section>
@@ -150,7 +150,7 @@
 
       <h2>Kamera, mikrofoni ja puhe</h2>
       <p>Plantry pyytää näitä vain, kun käytät niitä tarvitsevia ominaisuuksia, ja voit kieltäytyä ja käyttää silti sovelluksen muita osia.</p>
-      <p><b>Kamera.</b> Käytetään jääkaapin kuvaamiseen Tähteet-toiminnossa, kuvien lisäämiseen omiin resepteihisi ja halutessasi käsieleiden tunnistamiseen kokkauksen aikana. Eleiden tunnistus tapahtuu kokonaan laitteellasi, eikä niitä kuvaruutuja koskaan tallenneta tai lähetetä minnekään. Myös omiin resepteihisi lisäämäsi kuvat pysyvät laitteellasi. Jääkaappikuvat ovat ainoa poikkeus, ja seuraava osio kertoo tarkalleen, mitä niille tapahtuu.</p>
+      <p><b>Kamera.</b> Käytetään jääkaapin kuvaamiseen Tähteet-toiminnossa ja skannaamiesi keittokirjan sivujen kuvaamiseen, kuvien lisäämiseen omiin resepteihisi ja halutessasi käsieleiden tunnistamiseen kokkauksen aikana. Eleiden tunnistus tapahtuu kokonaan laitteellasi, eikä niitä kuvaruutuja koskaan tallenneta tai lähetetä minnekään. Myös omiin resepteihisi lisäämäsi kuvat pysyvät laitteellasi, ellet pyydä Premiumia siistimään jotakin niistä. Jääkaappikuvat ja keittokirjan sivut ovat poikkeuksia, ja alla olevat osiot kertovat tarkalleen, mitä niille tapahtuu.</p>
       <p><b>Mikrofoni ja puheentunnistus.</b> Käytetään lyhyisiin äänikomentoihin koko näytön kokkaustilassa, kuten ”next” tai ”start timer”. Tunnistus tapahtuu laitteella. Ääntä ei tallenneta eikä lähetetä, eikä se päädy Applen eikä meidän palvelimillemme.</p>
       <p><b>Kuvakirjasto.</b> Pyydetään vain, kun tallennat Plantryn tekemän kuvan tai videon, esimerkiksi ruokalistan, jonka haluat jakaa. Plantry kirjoittaa kirjastoosi eikä lue sitä.</p>
 
@@ -158,11 +158,25 @@
       <p>Kun kuvaat jääkaappisi Tähteet-toiminnossa, kuvan täytyy lähteä laitteeltasi, jotta se voidaan lukea. Tässä on koko sen reitti.</p>
       <p>Plantry pienentää kuvan ja lähettää sen omalle palvelimellemme osoitteeseen scan.plantry.app. Palvelin välittää sen Claudelle, Anthropicin tekemälle tekoälymallille, joka lukee kuvan ja palauttaa luettelon ainesten nimistä. Nimet palaavat laitteellesi, ja kuva on tehnyt tehtävänsä.</p>
       <p><b>Emme säilytä kuvaa.</b> Sitä ei tallenneta palvelimellemme, se ei päädy Plantry-kirjastoosi, ellet itse lisää sitä reseptiin, eikä sitä käytetä minkään mallin kouluttamiseen. Talteen jää vain luettelo ainesten nimistä laitteellesi, Tähteet-listaan, jota voit muokata tai jonka voit tyhjentää milloin haluat.</p>
-      <p>Pyynnön mukana kulkee myös App Store -kuittisi, koska ainesten tunnistus on Premium-ominaisuus ja palvelimen täytyy tarkistaa se ennen kuin se tekee työn. Kuitti kertoo, onko tilaus voimassa, eikä mitään muuta sinusta.</p>
+      <p>Pyynnön mukana kulkee myös App Store -kuittisi tai, jos sinulla ei ole Premiumia, Applen allekirjoittama tieto siitä, että olet ladannut Plantryn (niin sanottu AppTransaction). Palvelin tarkistaa niiden avulla, onko sinulla tilaus, ja laskee, montako ilmaista kuvaa olet käyttänyt. Kumpikaan ei sisällä nimeäsi eikä sähköpostiosoitettasi.</p>
+
+      <h2>Keittokirjan sivujen skannaus</h2>
+      <p>Kun kuvaat keittokirjan sivun, painetun tai käsin kirjoitetun, Plantry lukee sen ensin laitteellasi. Vain jos tulos näyttää väärin luetulta, kuten käsialan kanssa usein käy, Plantry pienentää kuvan ja lähettää sen osoitteeseen scan.plantry.app, jossa Claude lukee sivun ja palauttaa reseptin. Resepti tallennetaan laitteellesi.</p>
+      <p><b>Emme säilytä kuvaa.</b> Sitä ei tallenneta palvelimellemme, eikä sitä käytetä minkään mallin kouluttamiseen. Pyynnön mukana kulkee sama kuitti tai AppTransaction kuin jääkaappikuvassa, jotta palvelin voi laskea, montako ilmaista sivua olet käyttänyt.</p>
+
+      <h2>Reseptin tiedot</h2>
+      <p>Kun tallennat reseptin, Plantry voi lähettää sen kuvan, ainekset ja vaiheet osoitteeseen scan.plantry.app, jossa Claude päättelee, millainen ruokalaji on kyseessä, mitä siinä on (esimerkiksi onko se vegaaninen tai gluteeniton), kauanko sen valmistus kestää ja tarjoillaanko se lämpimänä, jolloin kuvan päälle nousee hento höyry. Vastaukset tallennetaan reseptin mukana laitteellesi, eikä kuvaa säilytetä palvelimellamme. Pyynnön mukana kulkee sama kuitti tai AppTransaction, ja tämä on kaikille ilmaista.</p>
 
       <h2>Reseptien tallentaminen verkosta ja somevideoista</h2>
       <p>Kun tallennat reseptin verkkosivulta, Plantry hakee sivun lukeakseen reseptin siitä. Sivusto, jolta tallennat, näkee pyynnön samalla tavalla kuin minkä tahansa selaimen pyynnön.</p>
-      <p>Ruokareelin tai TikTokin tallentaminen kulkee oman palvelimemme media.plantry.app kautta. Palvelin hakee julkaisun ja palauttaa videon ja sen kuvatekstin. Lähetämme palvelimelle jakamasi linkin emmekä mitään sinusta. Valmis resepti tallennetaan laitteellesi.</p>
+      <p>Ruokareelin tai TikTokin tallentaminen kulkee oman palvelimemme media.plantry.app kautta. Palvelin hakee julkaisun ja palauttaa videon ja sen kuvatekstin. Lähetämme palvelimelle jakamasi linkin emmekä mitään sinusta. Valmis resepti tallennetaan laitteellesi. Jos reelissä tai TikTokissa ei ole kirjoitettuja vaiheita, Plantry poimii ne siitä, mitä videolla sanotaan ja näytetään, ja tekee sen laitteellasi.</p>
+      <p>Kun tuot reseptejä Melan tai Paprikan vientitiedostosta, tiedosto luetaan kokonaan laitteellasi. Mitään ei ladata palvelimelle.</p>
+
+      <h2>Reseptien kääntäminen</h2>
+      <p>Kun tallentamasi resepti on kirjoitettu toisella kielellä, Plantry kääntää sen sinun kielellesi. Premiumilla reseptin sanat (nimi, johdanto, ainekset ja vaiheet) lähetetään omalle palvelimellemme osoitteeseen media.plantry.app, joka kääntää ne OpenAI:n tekoälymallilla ja palauttaa käännöksen. Määrät ja yksiköt pysyvät laitteellasi, ja pyynnön mukana kulkee App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi. Ilman Premiumia Plantry kääntää laitteellasi Apple Intelligencen avulla, jos laitteesi ja kielesi tukevat sitä, eikä mitään lähetetä. Voit poistaa käännökset käytöstä kohdassa Asetukset &rarr; Reseptit.</p>
+
+      <h2>Reseptikuvat Premiumilla</h2>
+      <p>Premiumilla Plantry voi siistiä reseptin kuvan tai tehdä kuvan reseptille, jolla sitä ei ole. Siistittävä kuva lähetetään reseptin nimen ja ainesten kanssa osoitteeseen media.plantry.app; uutta kuvaa varten lähetetään vain nimi ja ainekset. Palvelin teettää kuvan OpenAI:n kuvamallilla ja palauttaa sen, ja Plantry tallentaa sen reseptin mukana laitteellesi. Pyynnön mukana kulkee myös App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi.</p>
 
       <h2>Tilaukset ja maksut</h2>
       <p>Plantry Premiumia myydään Applen sovelluksen sisäisinä ostoina. Apple hoitaa maksun ja kertoo sovellukselle, onko tilaus voimassa. Emme koskaan näe emmekä tallenna korttitietojasi, laskutusosoitettasi tai Apple-tiliäsi. Hyvitykset myöntää Apple osoitteessa <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.</p>
@@ -171,7 +185,7 @@
       <p>Jos kirjoitat meille, säilytämme viestisi ja osoitteesi, jotta voimme vastata ja palata asiaan, jos sama ongelma toistuu. Tukiviesti ei liitä sinua postituslistalle, emmekä luovuta osoitettasi kenellekään.</p>
 
       <h2>Keitä muita on mukana</h2>
-      <p>Täydellinen luettelo kolmansista osapuolista: <b>Apple</b> App Storea, maksuja ja iCloudia varten; <b>TelemetryDeck</b> yllä kuvattuja nimettömiä tilastoja varten; <b>Anthropic</b>, jonka Claude-malli lukee jääkaappikuvan, kun käytät Tähteet-toimintoa; sekä <b>verkkosivustot ja somepalvelut, joilta itse päätät tallentaa reseptin</b>. Mainosverkostoja, tietojen välittäjiä tai somepalveluiden seurantapikseleitä ei ole.</p>
+      <p>Täydellinen luettelo kolmansista osapuolista: <b>Apple</b> App Storea, maksuja ja iCloudia varten; <b>TelemetryDeck</b> yllä kuvattuja nimettömiä tilastoja varten; <b>Anthropic</b>, jonka Claude-malli lukee jääkaappikuvia ja keittokirjan sivuja ja päättelee reseptien tietoja skannauspalvelimellemme; <b>OpenAI</b>, jonka mallit kääntävät reseptejä ja tekevät reseptikuvia mediapalvelimellemme; sekä <b>verkkosivustot ja somepalvelut, joilta itse päätät tallentaa reseptin</b>. Mainosverkostoja, tietojen välittäjiä tai somepalveluiden seurantapikseleitä ei ole.</p>
       <p>Emme myy, vuokraa tai vaihda henkilötietoja, emmekä ole koskaan tehneet niin.</p>
 
       <h2>Lapset</h2>

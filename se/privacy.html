@@ -131,14 +131,14 @@
   <div class="policy-summary">
     <h2>Kortversionen</h2>
     <p>Dina recept, matsedlar och inköpslistor sparas på din enhet, inte på våra servrar. Det finns inga konton, så det finns ingenting att logga in på.</p>
-    <p>Vi samlar in anonym användningsstatistik för att se vilka funktioner som faktiskt används. Några saker lämnar din enhet, och bara när du ber om det: en kylskåpsbild i Rester, en kokbokssida som Plantry inte kan läsa själv, detaljerna i ett recept du sparar och, med Premium, ett recept som ska översättas eller en bild som ska göras. Allt det beskrivs nedan, och bilderna sparas inte efteråt. Vi säljer inga uppgifter, vi har ingen annonsering och vi använder inga annons-id:n.</p>
+    <p>Vi samlar in anonym användningsstatistik för att se vilka funktioner som faktiskt används. Några saker lämnar din enhet, och bara när du ber om det: en kylskåpsbild i Rester, en kokbokssida som Plantry inte kan läsa själv, detaljerna i ett recept du sparar och, med Premium, ett recept som ska översättas eller remixas eller en bild som ska göras. Allt det beskrivs nedan, och bilderna sparas inte efteråt. Vi säljer inga uppgifter, vi har ingen annonsering och vi använder inga annons-id:n.</p>
   </div>
 
   <section>
     <div class="about-inner">
 
       <h2>Vad Plantry sparar, och var</h2>
-      <p>Allt du skapar i Plantry ligger på din enhet: recepten du sparar eller skriver, dina matsedlar, din inköpslista, din kokbok och dina inställningar. Det laddas inte upp till oss, och vi kan inte se det. Raderar du appen raderas det, vilket också är skälet till att vi i dag inte kan återställa något åt dig.</p>
+      <p>Allt du skapar i Plantry ligger på din enhet: recepten du sparar eller skriver, dina matsedlar, din inköpslista, din kokbok och dina inställningar, även allergierna och maten du undviker. Det laddas inte upp till oss, och vi kan inte se det. Raderar du appen raderas det, vilket också är skälet till att vi i dag inte kan återställa något åt dig.</p>
       <p>Ett fåtal inställningar, till exempel vilka tips du redan sett, synkas via ditt eget iCloud-konto med Apples nyckel-värdelagring. De uppgifterna tillhör ditt Apple-konto och går via Apple, inte via oss.</p>
 
       <h2>Anonym användningsstatistik</h2>
@@ -161,7 +161,7 @@
       <p>Förfrågan innehåller också ditt App Store-kvitto eller, om du inte har Premium, Apples signerade intyg om att du har hämtat Plantry (en så kallad AppTransaction). Servern använder dem för att kontrollera om du prenumererar och för att räkna hur många gratisbilder du har använt. Inget av dem innehåller ditt namn eller din mejladress.</p>
 
       <h2>Att skanna kokbokssidor</h2>
-      <p>När du fotograferar en sida ur en kokbok, tryckt eller handskriven, läser Plantry den först på din enhet. Bara när resultatet ser feltolkat ut, som det ofta gör med handskrift, krymper Plantry bilden och skickar den till scan.plantry.app, där Claude läser sidan och svarar med receptet. Receptet sparas på din enhet.</p>
+      <p>När du fotograferar en sida ur en kokbok, tryckt eller handskriven, eller klistrar in en bild på ett recept, läser Plantry den först på din enhet. Bara när resultatet ser feltolkat ut, som det ofta gör med handskrift, krymper Plantry bilden och skickar den till scan.plantry.app, där Claude läser sidan och svarar med receptet. Receptet sparas på din enhet.</p>
       <p><b>Vi sparar inte bilden.</b> Den lagras inte på vår server, och den används inte för att träna någon modell. Förfrågan innehåller samma kvitto eller AppTransaction som en kylskåpsbild, så att servern kan räkna hur många gratissidor du har använt.</p>
 
       <h2>Receptdetaljer</h2>
@@ -175,6 +175,9 @@
       <h2>Att översätta recept</h2>
       <p>När ett recept du sparar är skrivet på ett annat språk översätter Plantry det till ditt. Med Premium skickas receptets ord (namnet, inledningen, ingredienserna och stegen) till vår egen server på media.plantry.app, som låter en AI-modell från OpenAI översätta dem och skickar tillbaka översättningen. Mängder och enheter stannar på din enhet, och förfrågan innehåller ditt App Store-kvitto så att servern kan kontrollera din prenumeration. Utan Premium översätter Plantry på din enhet med Apple Intelligence, där din enhet och ditt språk stöds, och inget skickas. Du kan stänga av översättningen under Inställningar &rarr; Recept.</p>
 
+      <h2>Att remixa recept med Premium</h2>
+      <p>När du remixar ett recept skickar Plantry receptet och det du bad om till vår egen server på media.plantry.app, som låter en AI-modell från OpenAI skriva den nya versionen och skickar tillbaka den. Hushållets allergier och maten ni undviker följer med bara när du väljer att få receptet anpassat efter dem. Vi sparar varken receptet, din önskan eller dina allergier på vår server. Förfrågan innehåller också ditt App Store-kvitto, så att servern kan kontrollera din prenumeration.</p>
+
       <h2>Receptbilder med Premium</h2>
       <p>Med Premium kan Plantry snygga till ett recepts bild, eller göra en till ett recept som saknar bild. När en bild snyggas till skickas den, med receptets namn och ingredienser, till media.plantry.app; för en ny bild skickas bara namnet och ingredienserna. Servern låter en bildmodell från OpenAI göra bilden och skickar tillbaka den, och Plantry sparar den med receptet på din enhet. Förfrågan innehåller också ditt App Store-kvitto, så att servern kan kontrollera din prenumeration.</p>
 
@@ -185,7 +188,7 @@
       <p>Skriver du till oss sparar vi ditt meddelande och din adress så att vi kan svara och följa upp om samma problem kommer tillbaka. Vi lägger inte till dig i någon utskickslista utifrån ett supportmejl, och vi lämnar inte din adress vidare.</p>
 
       <h2>Vilka andra är inblandade</h2>
-      <p>Den fullständiga listan över tredje parter: <b>Apple</b>, för App Store, betalningar och iCloud; <b>TelemetryDeck</b>, för den anonyma statistiken ovan; <b>Anthropic</b>, vars modell Claude läser kylskåpsbilder och kokbokssidor och tar fram receptdetaljer åt vår skanningsserver; <b>OpenAI</b>, vars modeller översätter recept och gör receptbilder åt vår medieserver; och de <b>webbplatser och sociala plattformar du själv väljer att spara ett recept från</b>. Det finns inga annonsnätverk, inga datamäklare och inga spårningspixlar från sociala medier.</p>
+      <p>Den fullständiga listan över tredje parter: <b>Apple</b>, för App Store, betalningar och iCloud; <b>TelemetryDeck</b>, för den anonyma statistiken ovan; <b>Anthropic</b>, vars modell Claude läser kylskåpsbilder och kokbokssidor och tar fram receptdetaljer åt vår skanningsserver; <b>OpenAI</b>, vars modeller översätter och remixar recept och gör receptbilder åt vår medieserver; och de <b>webbplatser och sociala plattformar du själv väljer att spara ett recept från</b>. Det finns inga annonsnätverk, inga datamäklare och inga spårningspixlar från sociala medier.</p>
       <p>Vi säljer, hyr ut eller byter inte personuppgifter, och det har vi aldrig gjort.</p>
 
       <h2>Barn</h2>
@@ -213,7 +216,7 @@
       <h3>Ändringar i villkoren</h3>
       <p>Vi kan uppdatera de här villkoren. När vi gör det publicerar vi den nya versionen här och ändrar datumet nedan. Om du fortsätter använda Plantry efter det godkänner du de nya villkoren.</p>
 
-      <p class="policy-updated">Senast uppdaterad 16 december 2026.</p>
+      <p class="policy-updated">Senast uppdaterad 22 december 2026.</p>
 
       <h2>Kontakt</h2>
       <p>Frågor om något av det här går till <a href="mailto:hello@filibaba.com">hello@filibaba.com</a>.</p>

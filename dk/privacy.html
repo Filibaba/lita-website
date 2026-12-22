@@ -131,14 +131,14 @@
   <div class="policy-summary">
     <h2>Kortversionen</h2>
     <p>Dine opskrifter, madplaner og indkøbslister gemmes på din enhed, ikke på vores servere. Der er ingen konti, så der er ingenting at logge ind på.</p>
-    <p>Vi indsamler anonym brugsstatistik for at se, hvilke funktioner der rent faktisk bliver brugt. Nogle få ting forlader din enhed, og kun når du selv beder om det: et køleskabsbillede i Rester, en kogebogsside, som Plantry ikke selv kan læse, detaljerne i en opskrift, du gemmer, og med Premium en opskrift, der skal oversættes, eller et billede, der skal laves. Hvert tilfælde er beskrevet nedenfor, og billederne gemmes ikke bagefter. Vi sælger ingen oplysninger, vi har ingen annoncering, og vi bruger ingen annonce-id'er.</p>
+    <p>Vi indsamler anonym brugsstatistik for at se, hvilke funktioner der rent faktisk bliver brugt. Nogle få ting forlader din enhed, og kun når du selv beder om det: et køleskabsbillede i Rester, en kogebogsside, som Plantry ikke selv kan læse, detaljerne i en opskrift, du gemmer, og med Premium en opskrift, der skal oversættes eller remixes, eller et billede, der skal laves. Hvert tilfælde er beskrevet nedenfor, og billederne gemmes ikke bagefter. Vi sælger ingen oplysninger, vi har ingen annoncering, og vi bruger ingen annonce-id'er.</p>
   </div>
 
   <section>
     <div class="about-inner">
 
       <h2>Hvad Plantry gemmer, og hvor</h2>
-      <p>Alt, hvad du opretter i Plantry, ligger på din enhed: de opskrifter, du gemmer eller skriver, dine madplaner, din indkøbsliste, din kogebog og dine indstillinger. Det bliver ikke uploadet til os, og vi kan ikke se det. Sletter du appen, bliver det slettet, hvilket også er grunden til, at vi i dag ikke kan gendanne noget for dig.</p>
+      <p>Alt, hvad du opretter i Plantry, ligger på din enhed: de opskrifter, du gemmer eller skriver, dine madplaner, din indkøbsliste, din kogebog og dine indstillinger, også allergierne og den mad, du undgår. Det bliver ikke uploadet til os, og vi kan ikke se det. Sletter du appen, bliver det slettet, hvilket også er grunden til, at vi i dag ikke kan gendanne noget for dig.</p>
       <p>Nogle få indstillinger, for eksempel hvilke tips du allerede har set, synkroniseres via din egen iCloud-konto med Apples nøgle-værdi-lagring. De oplysninger tilhører din Apple-konto og går via Apple, ikke via os.</p>
 
       <h2>Anonym brugsstatistik</h2>
@@ -161,7 +161,7 @@
       <p>Forespørgslen indeholder også din App Store-kvittering eller, hvis du ikke har Premium, Apples signerede bevis på, at du har hentet Plantry (en såkaldt AppTransaction). Serveren bruger dem til at tjekke, om du abonnerer, og til at tælle, hvor mange gratis billeder du har brugt. Ingen af dem indeholder dit navn eller din e-mailadresse.</p>
 
       <h2>Scanning af kogebogssider</h2>
-      <p>Når du fotograferer en side fra en kogebog, trykt eller håndskrevet, læser Plantry den først på din enhed. Kun når resultatet ser fejllæst ud, som det ofte gør med håndskrift, formindsker Plantry billedet og sender det til scan.plantry.app, hvor Claude læser siden og sender opskriften tilbage. Opskriften gemmes på din enhed.</p>
+      <p>Når du fotograferer en side fra en kogebog, trykt eller håndskrevet, eller indsætter et billede af en opskrift, læser Plantry den først på din enhed. Kun når resultatet ser fejllæst ud, som det ofte gør med håndskrift, formindsker Plantry billedet og sender det til scan.plantry.app, hvor Claude læser siden og sender opskriften tilbage. Opskriften gemmes på din enhed.</p>
       <p><b>Vi gemmer ikke billedet.</b> Det bliver ikke lagret på vores server, og det bruges ikke til at træne nogen model. Forespørgslen indeholder den samme kvittering eller AppTransaction som et køleskabsbillede, så serveren kan tælle, hvor mange gratis sider du har brugt.</p>
 
       <h2>Opskriftsdetaljer</h2>
@@ -175,6 +175,9 @@
       <h2>Oversættelse af opskrifter</h2>
       <p>Når en opskrift, du gemmer, er skrevet på et andet sprog, oversætter Plantry den til dit. Med Premium sendes opskriftens ord (navnet, introduktionen, ingredienserne og trinnene) til vores egen server på media.plantry.app, som får dem oversat af en AI-model fra OpenAI og sender oversættelsen tilbage. Mængder og enheder bliver på din enhed, og forespørgslen indeholder din App Store-kvittering, så serveren kan tjekke dit abonnement. Uden Premium oversætter Plantry på din enhed med Apple Intelligence, hvor din enhed og dit sprog understøttes, og intet bliver sendt. Du kan slå oversættelse fra under Indstillinger &rarr; Opskrifter.</p>
 
+      <h2>Remix af opskrifter med Premium</h2>
+      <p>Når du remixer en opskrift, sender Plantry opskriften og det, du bad om, til vores egen server på media.plantry.app, som får den nye version skrevet af en AI-model fra OpenAI og sender den tilbage. Husstandens allergier og den mad, I undgår, sendes kun med, når du vælger at få opskriften tilpasset efter dem. Vi gemmer hverken opskriften, dit ønske eller dine allergier på vores server. Forespørgslen indeholder også din App Store-kvittering, så serveren kan tjekke dit abonnement.</p>
+
       <h2>Opskriftsbilleder med Premium</h2>
       <p>Med Premium kan Plantry rydde op i en opskrifts billede eller lave et til en opskrift, der ikke har noget. Når et billede ryddes op, sendes det sammen med opskriftens navn og ingredienser til media.plantry.app; til et nyt billede sendes kun navnet og ingredienserne. Serveren får billedet lavet af en billedmodel fra OpenAI og sender det tilbage, og Plantry gemmer det sammen med opskriften på din enhed. Forespørgslen indeholder også din App Store-kvittering, så serveren kan tjekke dit abonnement.</p>
 
@@ -185,7 +188,7 @@
       <p>Skriver du til os, gemmer vi din besked og din adresse, så vi kan svare og følge op, hvis det samme problem kommer igen. Vi føjer dig ikke til nogen mailingliste på baggrund af en supportmail, og vi giver ikke din adresse videre.</p>
 
       <h2>Hvem der ellers er involveret</h2>
-      <p>Den fuldstændige liste over tredjeparter: <b>Apple</b>, til App Store, betalinger og iCloud; <b>TelemetryDeck</b>, til den anonyme statistik ovenfor; <b>Anthropic</b>, hvis model Claude læser køleskabsbilleder og kogebogssider og finder opskriftsdetaljer for vores scanningsserver; <b>OpenAI</b>, hvis modeller oversætter opskrifter og laver opskriftsbilleder for vores medieserver; og de <b>websteder og sociale platforme, du selv vælger at gemme en opskrift fra</b>. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels fra sociale medier.</p>
+      <p>Den fuldstændige liste over tredjeparter: <b>Apple</b>, til App Store, betalinger og iCloud; <b>TelemetryDeck</b>, til den anonyme statistik ovenfor; <b>Anthropic</b>, hvis model Claude læser køleskabsbilleder og kogebogssider og finder opskriftsdetaljer for vores scanningsserver; <b>OpenAI</b>, hvis modeller oversætter og remixer opskrifter og laver opskriftsbilleder for vores medieserver; og de <b>websteder og sociale platforme, du selv vælger at gemme en opskrift fra</b>. Der er ingen annoncenetværk, ingen datamæglere og ingen sporingspixels fra sociale medier.</p>
       <p>Vi sælger, udlejer eller bytter ikke personoplysninger, og det har vi aldrig gjort.</p>
 
       <h2>Børn</h2>
@@ -213,7 +216,7 @@
       <h3>Ændringer af vilkårene</h3>
       <p>Vi kan opdatere disse vilkår. Når vi gør det, offentliggør vi den nye version her og ændrer datoen nedenfor. Hvis du fortsætter med at bruge Plantry derefter, accepterer du de nye vilkår.</p>
 
-      <p class="policy-updated">Senest opdateret 16. december 2026.</p>
+      <p class="policy-updated">Senest opdateret 22. december 2026.</p>
 
       <h2>Kontakt</h2>
       <p>Spørgsmål om noget af det her går til <a href="mailto:hello@filibaba.com">hello@filibaba.com</a>.</p>

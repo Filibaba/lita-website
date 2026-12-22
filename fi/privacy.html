@@ -131,14 +131,14 @@
   <div class="policy-summary">
     <h2>Lyhyesti</h2>
     <p>Reseptisi, ruokalistasi ja ostoslistasi tallennetaan laitteellesi eikä palvelimillemme. Meillä ei ole käyttäjätilejä, joten mihinkään ei tarvitse kirjautua.</p>
-    <p>Keräämme nimettömiä käyttötilastoja nähdäksemme, mitä ominaisuuksia käytetään. Muutama asia lähtee laitteeltasi, ja vain silloin, kun itse pyydät: Tähteet-toiminnon jääkaappikuva, keittokirjan sivu, jota Plantry ei osaa lukea itse, tallentamasi reseptin tiedot sekä Premiumilla käännettävä resepti tai teetettävä kuva. Kukin näistä kuvataan alla, eikä kuvia säilytetä jälkikäteen. Emme myy tietoja, meillä ei ole mainontaa, emmekä käytä mainostunnisteita.</p>
+    <p>Keräämme nimettömiä käyttötilastoja nähdäksemme, mitä ominaisuuksia käytetään. Muutama asia lähtee laitteeltasi, ja vain silloin, kun itse pyydät: Tähteet-toiminnon jääkaappikuva, keittokirjan sivu, jota Plantry ei osaa lukea itse, tallentamasi reseptin tiedot sekä Premiumilla käännettävä tai remiksattava resepti tai teetettävä kuva. Kukin näistä kuvataan alla, eikä kuvia säilytetä jälkikäteen. Emme myy tietoja, meillä ei ole mainontaa, emmekä käytä mainostunnisteita.</p>
   </div>
 
   <section>
     <div class="about-inner">
 
       <h2>Mitä Plantry tallentaa ja missä</h2>
-      <p>Kaikki, mitä luot Plantryssa, on laitteellasi: tallentamasi tai kirjoittamasi reseptit, ruokalistasi, ostoslistasi, keittokirjasi ja asetuksesi. Niitä ei ladata meille, emmekä näe niitä. Sovelluksen poistaminen poistaa ne, ja siksi meillä ei tällä hetkellä ole keinoa palauttaa niitä sinulle.</p>
+      <p>Kaikki, mitä luot Plantryssa, on laitteellasi: tallentamasi tai kirjoittamasi reseptit, ruokalistasi, ostoslistasi, keittokirjasi ja asetuksesi, myös allergiat ja ruoat, joita vältät. Niitä ei ladata meille, emmekä näe niitä. Sovelluksen poistaminen poistaa ne, ja siksi meillä ei tällä hetkellä ole keinoa palauttaa niitä sinulle.</p>
       <p>Muutama asetus, esimerkiksi se, mitkä vinkit olet jo nähnyt, synkronoidaan oman iCloud-tilisi kautta Applen avain-arvo-tallennuksella. Nämä tiedot kuuluvat Apple-tilillesi ja kulkevat Applen kautta, eivät meidän kauttamme.</p>
 
       <h2>Nimettömät käyttötilastot</h2>
@@ -161,7 +161,7 @@
       <p>Pyynnön mukana kulkee myös App Store -kuittisi tai, jos sinulla ei ole Premiumia, Applen allekirjoittama tieto siitä, että olet ladannut Plantryn (niin sanottu AppTransaction). Palvelin tarkistaa niiden avulla, onko sinulla tilaus, ja laskee, montako ilmaista kuvaa olet käyttänyt. Kumpikaan ei sisällä nimeäsi eikä sähköpostiosoitettasi.</p>
 
       <h2>Keittokirjan sivujen skannaus</h2>
-      <p>Kun kuvaat keittokirjan sivun, painetun tai käsin kirjoitetun, Plantry lukee sen ensin laitteellasi. Vain jos tulos näyttää väärin luetulta, kuten käsialan kanssa usein käy, Plantry pienentää kuvan ja lähettää sen osoitteeseen scan.plantry.app, jossa Claude lukee sivun ja palauttaa reseptin. Resepti tallennetaan laitteellesi.</p>
+      <p>Kun kuvaat keittokirjan sivun, painetun tai käsin kirjoitetun, tai liität kuvan reseptistä, Plantry lukee sen ensin laitteellasi. Vain jos tulos näyttää väärin luetulta, kuten käsialan kanssa usein käy, Plantry pienentää kuvan ja lähettää sen osoitteeseen scan.plantry.app, jossa Claude lukee sivun ja palauttaa reseptin. Resepti tallennetaan laitteellesi.</p>
       <p><b>Emme säilytä kuvaa.</b> Sitä ei tallenneta palvelimellemme, eikä sitä käytetä minkään mallin kouluttamiseen. Pyynnön mukana kulkee sama kuitti tai AppTransaction kuin jääkaappikuvassa, jotta palvelin voi laskea, montako ilmaista sivua olet käyttänyt.</p>
 
       <h2>Reseptin tiedot</h2>
@@ -175,6 +175,9 @@
       <h2>Reseptien kääntäminen</h2>
       <p>Kun tallentamasi resepti on kirjoitettu toisella kielellä, Plantry kääntää sen sinun kielellesi. Premiumilla reseptin sanat (nimi, johdanto, ainekset ja vaiheet) lähetetään omalle palvelimellemme osoitteeseen media.plantry.app, joka kääntää ne OpenAI:n tekoälymallilla ja palauttaa käännöksen. Määrät ja yksiköt pysyvät laitteellasi, ja pyynnön mukana kulkee App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi. Ilman Premiumia Plantry kääntää laitteellasi Apple Intelligencen avulla, jos laitteesi ja kielesi tukevat sitä, eikä mitään lähetetä. Voit poistaa käännökset käytöstä kohdassa Asetukset &rarr; Reseptit.</p>
 
+      <h2>Reseptien remiksaaminen Premiumilla</h2>
+      <p>Kun remiksaat reseptin, Plantry lähettää reseptin ja pyyntösi omalle palvelimellemme osoitteeseen media.plantry.app. Palvelin teettää uuden version OpenAI:n tekoälymallilla ja palauttaa sen. Taloutesi allergiat ja ruoat, joita vältät, lähetetään mukana vain, kun haluat, että resepti sovitetaan niihin. Emme tallenna palvelimellemme reseptiä, pyyntöäsi emmekä allergioitasi. Pyynnön mukana kulkee myös App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi.</p>
+
       <h2>Reseptikuvat Premiumilla</h2>
       <p>Premiumilla Plantry voi siistiä reseptin kuvan tai tehdä kuvan reseptille, jolla sitä ei ole. Siistittävä kuva lähetetään reseptin nimen ja ainesten kanssa osoitteeseen media.plantry.app; uutta kuvaa varten lähetetään vain nimi ja ainekset. Palvelin teettää kuvan OpenAI:n kuvamallilla ja palauttaa sen, ja Plantry tallentaa sen reseptin mukana laitteellesi. Pyynnön mukana kulkee myös App Store -kuittisi, jotta palvelin voi tarkistaa tilauksesi.</p>
 
@@ -185,7 +188,7 @@
       <p>Jos kirjoitat meille, säilytämme viestisi ja osoitteesi, jotta voimme vastata ja palata asiaan, jos sama ongelma toistuu. Tukiviesti ei liitä sinua postituslistalle, emmekä luovuta osoitettasi kenellekään.</p>
 
       <h2>Keitä muita on mukana</h2>
-      <p>Täydellinen luettelo kolmansista osapuolista: <b>Apple</b> App Storea, maksuja ja iCloudia varten; <b>TelemetryDeck</b> yllä kuvattuja nimettömiä tilastoja varten; <b>Anthropic</b>, jonka Claude-malli lukee jääkaappikuvia ja keittokirjan sivuja ja päättelee reseptien tietoja skannauspalvelimellemme; <b>OpenAI</b>, jonka mallit kääntävät reseptejä ja tekevät reseptikuvia mediapalvelimellemme; sekä <b>verkkosivustot ja somepalvelut, joilta itse päätät tallentaa reseptin</b>. Mainosverkostoja, tietojen välittäjiä tai somepalveluiden seurantapikseleitä ei ole.</p>
+      <p>Täydellinen luettelo kolmansista osapuolista: <b>Apple</b> App Storea, maksuja ja iCloudia varten; <b>TelemetryDeck</b> yllä kuvattuja nimettömiä tilastoja varten; <b>Anthropic</b>, jonka Claude-malli lukee jääkaappikuvia ja keittokirjan sivuja ja päättelee reseptien tietoja skannauspalvelimellemme; <b>OpenAI</b>, jonka mallit kääntävät ja remiksaavat reseptejä ja tekevät reseptikuvia mediapalvelimellemme; sekä <b>verkkosivustot ja somepalvelut, joilta itse päätät tallentaa reseptin</b>. Mainosverkostoja, tietojen välittäjiä tai somepalveluiden seurantapikseleitä ei ole.</p>
       <p>Emme myy, vuokraa tai vaihda henkilötietoja, emmekä ole koskaan tehneet niin.</p>
 
       <h2>Lapset</h2>
@@ -213,7 +216,7 @@
       <h3>Muutokset näihin ehtoihin</h3>
       <p>Voimme päivittää näitä ehtoja. Kun teemme niin, julkaisemme uuden version tällä sivulla ja muutamme alla olevan päivämäärän. Jos jatkat Plantryn käyttöä sen jälkeen, hyväksyt uudet ehdot.</p>
 
-      <p class="policy-updated">Päivitetty viimeksi 16. joulukuuta 2026.</p>
+      <p class="policy-updated">Päivitetty viimeksi 22. joulukuuta 2026.</p>
 
       <h2>Yhteystiedot</h2>
       <p>Lähetä kaikki tätä koskevat kysymykset osoitteeseen <a href="mailto:hello@filibaba.com">hello@filibaba.com</a>.</p>

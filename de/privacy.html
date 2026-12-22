@@ -131,14 +131,14 @@
   <div class="policy-summary">
     <h2>Die Kurzfassung</h2>
     <p>Deine Rezepte, Essenspläne und Einkaufslisten liegen auf deinem Gerät, nicht auf unseren Servern. Es gibt keine Konten, also gibt es nichts, wo wir dich anmelden könnten.</p>
-    <p>Wir erheben anonyme Nutzungsdaten, um zu sehen, welche Funktionen tatsächlich genutzt werden. Ein paar Dinge verlassen dein Gerät, und nur, wenn du darum bittest: ein Kühlschrankfoto im Reste-Ablauf, eine Kochbuchseite, die Plantry nicht selbst lesen kann, die Details eines Rezepts, das du speicherst, und mit Premium ein Rezept zum Übersetzen oder ein Foto, das erstellt werden soll. Jeder dieser Fälle wird unten beschrieben, und die Fotos werden danach nicht aufbewahrt. Wir verkaufen keine Daten, schalten keine Werbung und verwenden keine Werbe-IDs.</p>
+    <p>Wir erheben anonyme Nutzungsdaten, um zu sehen, welche Funktionen tatsächlich genutzt werden. Ein paar Dinge verlassen dein Gerät, und nur, wenn du darum bittest: ein Kühlschrankfoto im Reste-Ablauf, eine Kochbuchseite, die Plantry nicht selbst lesen kann, die Details eines Rezepts, das du speicherst, und mit Premium ein Rezept zum Übersetzen oder Remixen oder ein Foto, das erstellt werden soll. Jeder dieser Fälle wird unten beschrieben, und die Fotos werden danach nicht aufbewahrt. Wir verkaufen keine Daten, schalten keine Werbung und verwenden keine Werbe-IDs.</p>
   </div>
 
   <section>
     <div class="about-inner">
 
       <h2>Was Plantry speichert, und wo</h2>
-      <p>Alles, was du in Plantry anlegst, liegt auf deinem Gerät: die Rezepte, die du speicherst oder schreibst, deine Essenspläne, deine Einkaufsliste, dein Kochbuch und deine Einstellungen. Es wird nicht zu uns hochgeladen, und wir können es nicht sehen. Löschst du die App, ist es weg, weshalb wir dir heute auch nichts wiederherstellen können.</p>
+      <p>Alles, was du in Plantry anlegst, liegt auf deinem Gerät: die Rezepte, die du speicherst oder schreibst, deine Essenspläne, deine Einkaufsliste, dein Kochbuch und deine Einstellungen, einschließlich deiner Allergien und der Lebensmittel, die du vermeidest. Es wird nicht zu uns hochgeladen, und wir können es nicht sehen. Löschst du die App, ist es weg, weshalb wir dir heute auch nichts wiederherstellen können.</p>
       <p>Ein paar wenige Einstellungen, etwa welche Tipps du schon gesehen hast, synchronisieren über deinen eigenen iCloud-Account mit Apples Schlüssel-Wert-Speicher. Diese Daten gehören zu deinem Apple-Account und laufen über Apple, nicht über uns.</p>
 
       <h2>Anonyme Nutzungsdaten</h2>
@@ -161,7 +161,7 @@
       <p>Die Anfrage enthält außerdem deinen App-Store-Beleg oder, wenn du kein Premium hast, Apples signierten Nachweis, dass du Plantry geladen hast (eine sogenannte AppTransaction). Der Server prüft damit, ob du ein Abo hast, und zählt, wie viele kostenlose Fotos du schon genutzt hast. Keins von beiden enthält deinen Namen oder deine E-Mail-Adresse.</p>
 
       <h2>Kochbuchseiten scannen</h2>
-      <p>Wenn du eine Kochbuchseite fotografierst, gedruckt oder handgeschrieben, liest Plantry sie zuerst auf deinem Gerät. Nur wenn das Ergebnis nach Lesefehlern aussieht, wie so oft bei Handschrift, verkleinert Plantry das Foto und schickt es an scan.plantry.app, wo Claude die Seite liest und das Rezept zurückgibt. Das Rezept wird auf deinem Gerät gespeichert.</p>
+      <p>Wenn du eine Kochbuchseite fotografierst, gedruckt oder handgeschrieben, oder ein Bild von einem Rezept einfügst, liest Plantry das Bild zuerst auf deinem Gerät. Nur wenn das Ergebnis nach Lesefehlern aussieht, wie so oft bei Handschrift, verkleinert Plantry das Foto und schickt es an scan.plantry.app, wo Claude die Seite liest und das Rezept zurückgibt. Das Rezept wird auf deinem Gerät gespeichert.</p>
       <p><b>Wir behalten das Foto nicht.</b> Es wird nicht auf unserem Server gespeichert und nicht zum Trainieren eines Modells verwendet. Die Anfrage enthält denselben Beleg oder dieselbe AppTransaction wie ein Kühlschrankfoto, damit der Server zählen kann, wie viele kostenlose Seiten du schon genutzt hast.</p>
 
       <h2>Rezeptdetails</h2>
@@ -175,6 +175,9 @@
       <h2>Rezepte übersetzen</h2>
       <p>Ist ein Rezept, das du speicherst, in einer anderen Sprache geschrieben, übersetzt Plantry es in deine. Mit Premium gehen die Worte des Rezepts (Name, Einleitung, Zutaten und Schritte) an unseren eigenen Server unter media.plantry.app, der sie von einem KI-Modell von OpenAI übersetzen lässt und die Übersetzung zurückschickt. Mengen und Einheiten bleiben auf deinem Gerät, und die Anfrage enthält deinen App-Store-Beleg, damit der Server dein Abo prüfen kann. Ohne Premium übersetzt Plantry auf deinem Gerät mit Apple Intelligence, wo dein Gerät und deine Sprache das unterstützen, und es wird nichts gesendet. Unter Einstellungen &rarr; Rezepte kannst du die Übersetzung ausschalten.</p>
 
+      <h2>Rezepte remixen mit Premium</h2>
+      <p>Wenn du ein Rezept remixt, schickt Plantry das Rezept und deinen Änderungswunsch an unseren eigenen Server unter media.plantry.app, der die neue Fassung von einem KI-Modell von OpenAI schreiben lässt und sie zurückschickt. Die Allergien und vermiedenen Lebensmittel deines Haushalts gehen nur mit, wenn du das Rezept daran anpassen lässt. Wir speichern weder das Rezept noch deinen Wunsch noch deine Allergien auf unserem Server. Die Anfrage enthält außerdem deinen App-Store-Beleg, damit der Server dein Abo prüfen kann.</p>
+
       <h2>Rezeptfotos mit Premium</h2>
       <p>Mit Premium kann Plantry das Foto eines Rezepts bereinigen oder eins für ein Rezept ohne Foto erstellen. Zum Bereinigen geht das Foto zusammen mit Name und Zutaten des Rezepts an media.plantry.app, für ein neues Foto gehen nur Name und Zutaten dorthin. Der Server lässt das Bild von einem Bildmodell von OpenAI erstellen und schickt es zurück, und Plantry speichert es mit dem Rezept auf deinem Gerät. Die Anfrage enthält außerdem deinen App-Store-Beleg, damit der Server dein Abo prüfen kann.</p>
 
@@ -185,7 +188,7 @@
       <p>Wenn du uns schreibst, behalten wir deine Nachricht und deine Adresse, um antworten und nachfassen zu können, falls dasselbe Problem wiederkommt. Aus einer Support-Mail nehmen wir dich in keinen Verteiler auf, und wir geben deine Adresse nicht weiter.</p>
 
       <h2>Wer sonst beteiligt ist</h2>
-      <p>Die vollständige Liste der Dritten: <b>Apple</b>, für App Store, Zahlungen und iCloud; <b>TelemetryDeck</b>, für die anonymen Daten oben; <b>Anthropic</b>, dessen Modell Claude für unseren Scan-Server Kühlschrankfotos und Kochbuchseiten liest und Rezeptdetails ermittelt; <b>OpenAI</b>, dessen Modelle für unseren Medienserver Rezepte übersetzen und Rezeptfotos erstellen; und die <b>Websites und sozialen Plattformen, von denen du selbst ein Rezept speicherst</b>. Es gibt keine Werbenetzwerke, keine Datenhändler und keine Tracking-Pixel sozialer Netzwerke.</p>
+      <p>Die vollständige Liste der Dritten: <b>Apple</b>, für App Store, Zahlungen und iCloud; <b>TelemetryDeck</b>, für die anonymen Daten oben; <b>Anthropic</b>, dessen Modell Claude für unseren Scan-Server Kühlschrankfotos und Kochbuchseiten liest und Rezeptdetails ermittelt; <b>OpenAI</b>, dessen Modelle für unseren Medienserver Rezepte übersetzen und remixen und Rezeptfotos erstellen; und die <b>Websites und sozialen Plattformen, von denen du selbst ein Rezept speicherst</b>. Es gibt keine Werbenetzwerke, keine Datenhändler und keine Tracking-Pixel sozialer Netzwerke.</p>
       <p>Wir verkaufen, vermieten oder tauschen keine personenbezogenen Daten, und das haben wir nie getan.</p>
 
       <h2>Kinder</h2>
@@ -213,7 +216,7 @@
       <h3>Änderungen dieser Bedingungen</h3>
       <p>Wir können diese Bedingungen aktualisieren. In dem Fall veröffentlichen wir die neue Fassung hier und ändern das Datum unten. Wenn du Plantry danach weiter nutzt, stimmst du den neuen Bedingungen zu.</p>
 
-      <p class="policy-updated">Zuletzt aktualisiert am 16. Dezember 2026.</p>
+      <p class="policy-updated">Zuletzt aktualisiert am 22. Dezember 2026.</p>
 
       <h2>Kontakt</h2>
       <p>Fragen zu all dem gehen an <a href="mailto:hello@filibaba.com">hello@filibaba.com</a>.</p>

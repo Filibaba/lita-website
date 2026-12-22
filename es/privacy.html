@@ -131,14 +131,14 @@
   <div class="policy-summary">
     <h2>La versión corta</h2>
     <p>Tus recetas, tus menús semanales y tus listas de la compra se guardan en tu dispositivo, no en nuestros servidores. No hay cuentas, así que no hay nada donde iniciar sesión.</p>
-    <p>Recogemos estadísticas de uso anónimas para ver qué funciones se usan de verdad. Algunas cosas salen de tu dispositivo, y solo cuando tú lo pides: una foto de la nevera en Sobras, una página de un libro de cocina que Plantry no puede leer por sí sola, los detalles de una receta que guardas y, con Premium, una receta que traducir o una foto que crear. Cada caso se explica más abajo, y las fotos no se guardan después. No vendemos datos, no tenemos publicidad y no usamos identificadores publicitarios.</p>
+    <p>Recogemos estadísticas de uso anónimas para ver qué funciones se usan de verdad. Algunas cosas salen de tu dispositivo, y solo cuando tú lo pides: una foto de la nevera en Sobras, una página de un libro de cocina que Plantry no puede leer por sí sola, los detalles de una receta que guardas y, con Premium, una receta que traducir o remezclar o una foto que crear. Cada caso se explica más abajo, y las fotos no se guardan después. No vendemos datos, no tenemos publicidad y no usamos identificadores publicitarios.</p>
   </div>
 
   <section>
     <div class="about-inner">
 
       <h2>Qué guarda Plantry, y dónde</h2>
-      <p>Todo lo que creas en Plantry vive en tu dispositivo: las recetas que guardas o escribes, tus menús semanales, tu lista de la compra, tu libro de cocina y tus ajustes. No se sube a nosotros, y nosotros no podemos verlo. Si borras la app, se borra, y esa es también la razón por la que hoy no podemos recuperártelo.</p>
+      <p>Todo lo que creas en Plantry vive en tu dispositivo: las recetas que guardas o escribes, tus menús semanales, tu lista de la compra, tu libro de cocina y tus ajustes, incluidas las alergias y los alimentos que evitas. No se sube a nosotros, y nosotros no podemos verlo. Si borras la app, se borra, y esa es también la razón por la que hoy no podemos recuperártelo.</p>
       <p>Unos pocos ajustes, por ejemplo qué consejos ya has visto, se sincronizan a través de tu propia cuenta de iCloud con el almacenamiento clave-valor de Apple. Esos datos pertenecen a tu cuenta de Apple y pasan por Apple, no por nosotros.</p>
 
       <h2>Estadísticas de uso anónimas</h2>
@@ -161,7 +161,7 @@
       <p>La petición incluye también tu recibo de compra del App Store o, si no tienes Premium, el registro firmado por Apple de tu descarga de Plantry (llamado AppTransaction). El servidor los usa para comprobar si tienes una suscripción y para contar las fotos gratis que has usado. Ninguno de los dos incluye tu nombre ni tu correo electrónico.</p>
 
       <h2>Escanear páginas de libros de cocina</h2>
-      <p>Cuando fotografías una página de un libro de cocina, impresa o escrita a mano, Plantry la lee primero en tu dispositivo. Solo cuando esa lectura parece llena de errores, como pasa a menudo con la letra a mano, Plantry reduce la foto y la envía a scan.plantry.app, donde Claude lee la página y devuelve la receta. La receta se guarda en tu dispositivo.</p>
+      <p>Cuando fotografías una página de un libro de cocina, impresa o escrita a mano, o pegas la imagen de una receta, Plantry la lee primero en tu dispositivo. Solo cuando esa lectura parece llena de errores, como pasa a menudo con la letra a mano, Plantry reduce la foto y la envía a scan.plantry.app, donde Claude lee la página y devuelve la receta. La receta se guarda en tu dispositivo.</p>
       <p><b>No guardamos la foto.</b> No se almacena en nuestro servidor y no se usa para entrenar ningún modelo. La petición incluye el mismo recibo o la misma AppTransaction que una foto de la nevera, para que el servidor pueda contar las páginas gratis que has usado.</p>
 
       <h2>Detalles de las recetas</h2>
@@ -175,6 +175,9 @@
       <h2>Traducir recetas</h2>
       <p>Cuando una receta que guardas está escrita en otro idioma, Plantry la traduce al tuyo. Con Premium, las palabras de la receta (el nombre, la introducción, los ingredientes y los pasos) van a nuestro propio servidor en media.plantry.app, que las hace traducir por un modelo de IA de OpenAI y devuelve la traducción. Las cantidades y las unidades se quedan en tu dispositivo, y la petición incluye tu recibo del App Store para que el servidor pueda comprobar tu suscripción. Sin Premium, Plantry traduce en tu dispositivo con Apple Intelligence, cuando tu dispositivo y tu idioma lo admiten, y no se envía nada. Puedes desactivar la traducción en Ajustes &rarr; Recetas.</p>
 
+      <h2>Remezclar recetas con Premium</h2>
+      <p>Cuando remezclas una receta, Plantry envía la receta y lo que has pedido a nuestro propio servidor en media.plantry.app, que encarga la nueva versión a un modelo de IA de OpenAI y la devuelve. Las alergias de tu hogar y los alimentos que evitas solo se envían si eliges adaptar la receta a ellos. No guardamos en nuestro servidor ni la receta, ni lo que has pedido, ni tus alergias. La petición incluye también tu recibo del App Store, para que el servidor pueda comprobar tu suscripción.</p>
+
       <h2>Fotos de recetas con Premium</h2>
       <p>Con Premium, Plantry puede limpiar la foto de una receta o crear una para una receta que no la tiene. Para limpiarla, la foto se envía, junto con el nombre y los ingredientes de la receta, a media.plantry.app; para crear una nueva solo se envían el nombre y los ingredientes. El servidor encarga la imagen a un modelo de imagen de OpenAI y la devuelve, y Plantry la guarda con la receta en tu dispositivo. La petición incluye también tu recibo del App Store, para que el servidor pueda comprobar tu suscripción.</p>
 
@@ -185,7 +188,7 @@
       <p>Si nos escribes, guardamos tu mensaje y tu dirección para poder responder y hacer seguimiento si el mismo problema vuelve. Un correo de soporte no te apunta a ninguna lista de correo, y no cedemos tu dirección.</p>
 
       <h2>Quién más interviene</h2>
-      <p>La lista completa de terceros: <b>Apple</b>, para el App Store, los pagos e iCloud; <b>TelemetryDeck</b>, para las estadísticas anónimas de arriba; <b>Anthropic</b>, cuyo modelo Claude lee las fotos de la nevera y las páginas de libros de cocina y averigua los detalles de las recetas para nuestro servidor de escaneo; <b>OpenAI</b>, cuyos modelos traducen recetas y crean fotos de recetas para nuestro servidor multimedia; y las <b>webs y plataformas sociales desde las que tú eliges guardar una receta</b>. No hay redes publicitarias, ni intermediarios de datos, ni píxeles de seguimiento de redes sociales.</p>
+      <p>La lista completa de terceros: <b>Apple</b>, para el App Store, los pagos e iCloud; <b>TelemetryDeck</b>, para las estadísticas anónimas de arriba; <b>Anthropic</b>, cuyo modelo Claude lee las fotos de la nevera y las páginas de libros de cocina y averigua los detalles de las recetas para nuestro servidor de escaneo; <b>OpenAI</b>, cuyos modelos traducen y remezclan recetas y crean fotos de recetas para nuestro servidor multimedia; y las <b>webs y plataformas sociales desde las que tú eliges guardar una receta</b>. No hay redes publicitarias, ni intermediarios de datos, ni píxeles de seguimiento de redes sociales.</p>
       <p>No vendemos, alquilamos ni intercambiamos datos personales, y nunca lo hemos hecho.</p>
 
       <h2>Menores</h2>
@@ -213,7 +216,7 @@
       <h3>Cambios en estos términos</h3>
       <p>Podemos actualizar estos términos. Si lo hacemos, publicaremos la nueva versión aquí y cambiaremos la fecha de abajo. Si sigues usando Plantry después, aceptas los nuevos términos.</p>
 
-      <p class="policy-updated">Última actualización: 16 de diciembre de 2026.</p>
+      <p class="policy-updated">Última actualización: 22 de diciembre de 2026.</p>
 
       <h2>Contact</h2>
       <p>Las dudas sobre todo esto van a <a href="mailto:hello@filibaba.com">hello@filibaba.com</a>.</p>
